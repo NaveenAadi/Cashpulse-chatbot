@@ -1,2 +1,17 @@
+[project]
+name = "cashpulse-chatbot"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "scikit-learn",
+    "prophet",
+    "pandas",
+    "numpy",
+    "cloudpickle",
+    "python-multipart",
+]
+
 [tool.vercel]
 entrypoint = "standalone_chat_server:app"
