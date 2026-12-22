@@ -1,0 +1,2 @@
+[tool.vercel]
+entrypoint = "standalone_chat_server:app"
