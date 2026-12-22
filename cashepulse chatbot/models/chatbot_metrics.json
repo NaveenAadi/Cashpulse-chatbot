@@ -1,0 +1,83 @@
+{
+  "dataset_info": {
+    "train_samples": 2468,
+    "unseen_test_samples": 180,
+    "num_intents": 15,
+    "intents": [
+      "app_navigation_help",
+      "app_upload_help",
+      "check_balance_summary",
+      "check_cash_runway",
+      "check_forecast",
+      "expense_breakdown",
+      "financial_advice",
+      "goodbye",
+      "greeting",
+      "hire_employee_simulation",
+      "out_of_scope",
+      "remove_employee_simulation",
+      "report_export_help",
+      "transaction_management_help",
+      "what_if_expense_simulation"
+    ],
+    "languages": [
+      "English",
+      "Roman Urdu"
+    ]
+  },
+  "best_model": "LinearSVC_Calibrated",
+  "model_comparison": {
+    "LogisticRegression": {
+      "unseen_test_accuracy": 87.78,
+      "macro_precision": 88.45,
+      "macro_recall": 87.78,
+      "macro_f1": 87.87,
+      "weighted_f1": 87.87
+    },
+    "LinearSVC_Calibrated": {
+      "unseen_test_accuracy": 88.33,
+      "macro_precision": 88.91,
+      "macro_recall": 88.33,
+      "macro_f1": 88.43,
+      "weighted_f1": 88.43
+    },
+    "ComplementNB": {
+      "unseen_test_accuracy": 84.44,
+      "macro_precision": 84.76,
+      "macro_recall": 84.44,
+      "macro_f1": 84.29,
+      "weighted_f1": 84.29
+    },
+    "RandomForest": {
+      "unseen_test_accuracy": 73.33,
+      "macro_precision": 77.12,
+      "macro_recall": 73.33,
+      "macro_f1": 73.6,
+      "weighted_f1": 73.6
+    },
+    "MLP_NeuralNet": {
+      "unseen_test_accuracy": 83.33,
+      "macro_precision": 84.53,
+      "macro_recall": 83.33,
+      "macro_f1": 83.61,
+      "weighted_f1": 83.61
+    }
+  },
+  "best_model_per_intent_f1": {
+    "app_navigation_help": 83.33,
+    "app_upload_help": 95.65,
+    "check_balance_summary": 86.96,
+    "check_cash_runway": 80.0,
+    "check_forecast": 96.0,
+    "expense_breakdown": 90.91,
+    "financial_advice": 66.67,
+    "goodbye": 95.65,
+    "greeting": 96.0,
+    "hire_employee_simulation": 84.62,
+    "out_of_scope": 80.0,
+    "remove_employee_simulation": 83.33,
+    "report_export_help": 95.65,
+    "transaction_management_help": 96.0,
+    "what_if_expense_simulation": 95.65
+  }
+}

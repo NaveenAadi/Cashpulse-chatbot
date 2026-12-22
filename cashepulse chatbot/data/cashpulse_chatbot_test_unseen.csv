@@ -1,0 +1,181 @@
+text,intent
+bye assistant,goodbye
+how to fix a mistyped transaction amount,transaction_management_help
+what if i add 60k monthly cloud hosting cost,what_if_expense_simulation
+am i making profit or losing money,check_balance_summary
+agar office rent 50k barh jaye to runway par kya farq parega,what_if_expense_simulation
+shukriya bohat,goodbye
+my hbl pdf is failing to upload,app_upload_help
+what is the purpose of each screen,app_navigation_help
+salary aur supplier par kitna kharcha hai,expense_breakdown
+summarize my spending categories,expense_breakdown
+check my cash runway clock,check_cash_runway
+loss ko profit mein kaise badlun,financial_advice
+kaise shuru karun is website par,app_navigation_help
+dismiss 1 staff at 100k monthly savings calculate karo,remove_employee_simulation
+how do i remove duplicate transactions,transaction_management_help
+see you soon,goodbye
+pdf report download button kahan hai,report_export_help
+agar 1 lakh ki tankhwa par manager rakhun kya asar hoga,hire_employee_simulation
+what does ai predict for next 90 days,check_forecast
+reports history kahan nazar aati hai,report_export_help
+agle teen mahine mein balance kahan jayega,check_forecast
+if i hire a software engineer at 140000 what happens to profit,hire_employee_simulation
+downsize 1 employee 70k salary check new runway,remove_employee_simulation
+ocr text extract nahi kar raha,app_upload_help
+hello can we chat,greeting
+aaj barish hogi kya lahore mein,out_of_scope
+i am new please explain all sections,app_navigation_help
+khuda hafiz take care,goodbye
+agar operational cost 15 percent kam kar dun to kya hoga,what_if_expense_simulation
+mujhe ek latifa sunao,out_of_scope
+mera paisa sab se zyada kahan lag raha hai,expense_breakdown
+download statement summary pdf,report_export_help
+lay off 1 accountant earning 85000 impact batao,remove_employee_simulation
+kya main 55000 par junior accountant rakh sakta hun,hire_employee_simulation
+how do i navigate this platform,app_navigation_help
+meezan pdf kaise dalun,app_upload_help
+konse expenses sab se heavy hain,expense_breakdown
+sidebar ke saare options samjha dein,app_navigation_help
+mujhe web app samajh nahi aa rahi,app_navigation_help
+what formats can i upload,app_upload_help
+ok thank you so much,goodbye
+export all transactions to csv file,transaction_management_help
+check profit loss if i add one staff member for 65000,hire_employee_simulation
+show prophet time series prediction,check_forecast
+suggest ways to lower burn rate,financial_advice
+agr main aik employee remove kroo to kitna faida hoga,remove_employee_simulation
+exact date when balance reaches zero,check_cash_runway
+where is the search bar for transactions,transaction_management_help
+who won the football world cup,out_of_scope
+where is my cash leaking every month,expense_breakdown
+write html code for a navbar,out_of_scope
+my cash is dropping fast what should i do,financial_advice
+assalam alaikum,greeting
+tell me a bedtime story,out_of_scope
+category filter kaise lagate hain,transaction_management_help
+tell me my survival timer,check_cash_runway
+agar meri sales 20 percent barh jayein to profit kitna hoga,what_if_expense_simulation
+summarize my financial position,check_balance_summary
+what if my sales drop by 25 percent next month,what_if_expense_simulation
+how do i import bank transactions automatically,app_upload_help
+reduce variable spending by 10 percent simulate result,what_if_expense_simulation
+predict my cash after 1 month,check_forecast
+how much goes into rent and utilities,expense_breakdown
+net cash flow positive hai ya negative,check_balance_summary
+how can i delete a wrong expense entry,transaction_management_help
+business ko insolvency se bachane ke tips do,financial_advice
+closing chat,goodbye
+expected closing balance after quarter,check_forecast
+show my current liquidity snapshot,check_balance_summary
+simulate an extra expense of 120000 for 4 months,what_if_expense_simulation
+hi just logged in,greeting
+hi there assistant,greeting
+does it support scanned bank images,app_upload_help
+breakdown of operational spending,expense_breakdown
+hey need help,greeting
+upload button click kiya par file nahi gayi,app_upload_help
+future cash flow trend kya hai,check_forecast
+team mein 2 log add karne hain 100k per person,hire_employee_simulation
+rozana kitna paisa burn ho raha hai,check_cash_runway
+hey buddy,greeting
+top 3 expense heads batao,expense_breakdown
+what if i let go of 1 employee earning 90000,remove_employee_simulation
+hello jee,greeting
+agar ek banda kam kar dun 60k wala to loss khatam hoga kya,remove_employee_simulation
+explain how this software works,app_navigation_help
+guide me step by step on this website,app_navigation_help
+add manual entry button kahan hai,transaction_management_help
+naya developer hire karne se runway kitna kam hoga,hire_employee_simulation
+alfalah csv accept nahi ho rahi,app_upload_help
+can i filter ledger by date and type,transaction_management_help
+if i reduce my team by 2 people at 75k each,remove_employee_simulation
+employe rmove krne se kitni saving hogi,remove_employee_simulation
+excel sheet upload par error aa raha hai,app_upload_help
+thank you bye,goodbye
+what happens if i spend 200000 on ads for 2 months,what_if_expense_simulation
+kitna balance para hai abhi,check_balance_summary
+mahine ki aamdani aur ikhrajat dikhao,check_balance_summary
+kitne din mein mera cash zero ho jayega,check_cash_runway
+edit transaction category kaise karein,transaction_management_help
+which category takes most of my money,expense_breakdown
+what is my daily burn right now,check_cash_runway
+hiring 1 sales executive at 85k profit or loss batao,hire_employee_simulation
+best biryani place in lahore,out_of_scope
+kharcha kam karne ki best strategy kya hai,financial_advice
+kya main transaction edit kar sakta hun,transaction_management_help
+days left before insolvency,check_cash_runway
+simulate removing 1 employee from payroll,remove_employee_simulation
+what is the temperature outside,out_of_scope
+app use karne ka complete tarika batao,app_navigation_help
+is mahine profit hua ya nuksan,check_balance_summary
+how to upload ubl statement,app_upload_help
+transactions list kahan show hoti hai,transaction_management_help
+firing a developer at 130k how much runway do i gain,remove_employee_simulation
+kya ek worker hata kar mera profit barh jayega,remove_employee_simulation
+what features does cashpulse have,app_navigation_help
+what is the capital of france,out_of_scope
+kharchay ki tafseel batao,expense_breakdown
+can i afford 2 new employees at 90000 each,hire_employee_simulation
+kya agle mahine cash shortage hogi,check_forecast
+report generate kaise hoti hai,report_export_help
+aoa kesy ho,greeting
+mere data ke hisaab se mujhe kya karna chahiye,financial_advice
+good evening sir,greeting
+how to improve my net cash flow,financial_advice
+how to generate an excel financial report,report_export_help
+tesseract ocr fail ho gaya,app_upload_help
+total inflow vs outflow bata dein,check_balance_summary
+closing balance kitna show ho raha hai,check_balance_summary
+drag and drop bank xlsx kaise karun,app_upload_help
+morning bot,greeting
+list my biggest monthly costs,expense_breakdown
+monthly burn rate calculate karo,check_cash_runway
+what is my monthly net income,check_balance_summary
+how can i extend my cash runway by 30 days,financial_advice
+how to keep liquidity stable,financial_advice
+how long can my business survive,check_cash_runway
+salam dost,greeting
+allah hafiz bro,goodbye
+how to get my financial report file,report_export_help
+hypothetical expense 100k for 3 months check impact,what_if_expense_simulation
+calculate hiring cost impact for 150k employee,hire_employee_simulation
+done for today thanks,goodbye
+how much cash is in my bank today,check_balance_summary
+what steps should an sme take to avoid cash crunch,financial_advice
+agar 2 staff members ko nikal dun 80k salary wale,remove_employee_simulation
+suppose i take a loan with 45k monthly emi,what_if_expense_simulation
+recommended actions for my balance,financial_advice
+dashboard khali kyun nazar aa raha hai,app_navigation_help
+i need a printable summary for my accountant,report_export_help
+future balance estimation dikhao,check_forecast
+monthly liquidity report export karni hai,report_export_help
+how do i fix my car engine,out_of_scope
+ca report kis tab mein hai,report_export_help
+where do i download the ca style pdf,report_export_help
+mera runway critical hai ya safe,check_cash_runway
+bohot meharbani bye,goodbye
+excel workbook export kaise karun,report_export_help
+who is the president of usa,out_of_scope
+recruit a designer for 70k monthly will i go into loss,hire_employee_simulation
+manual income kaise add karni hai,transaction_management_help
+give me practical advice to save money,financial_advice
+crack a funny joke for me,out_of_scope
+hi cashpulse team,greeting
+can i save a cash flow report in xlsx,report_export_help
+extra 90000 kharcha 6 mahine ke liye add kar ke dekho,what_if_expense_simulation
+ek naya banda 60k par rakhna hai afford kar sakta hun,hire_employee_simulation
+if i cut monthly expenses by 80000 how much runway increases,what_if_expense_simulation
+90 din ka projection batao,check_forecast
+will my balance grow in next 60 days,check_forecast
+show category wise outflow share,expense_breakdown
+am i at risk of running out of cash,check_cash_runway
+mera total revenue aur kharcha batao,check_balance_summary
+agar 75k salary par naya worker rakhun to loss hoga kya,hire_employee_simulation
+play a song for me,out_of_scope
+thanks goodbye,goodbye
+overview of all tools in cashpulse,app_navigation_help
+projected balance in 2 months,check_forecast
+great help bye,goodbye
+liquidity shortage kab aayegi,check_cash_runway
+agle 30 din baad kitne paise honge,check_forecast

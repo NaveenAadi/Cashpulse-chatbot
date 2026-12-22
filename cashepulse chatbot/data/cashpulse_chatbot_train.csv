@@ -1,0 +1,2469 @@
+text,intent
+yar agar main 200000 par naya employee rakhun to kitna loss ya profit hoga,hire_employee_simulation
+yar biggest cost driver kya hai batao,expense_breakdown
+tell me if i hire a new employee at 80k salary what will be my profit or loss?,hire_employee_simulation
+can you cash flow behtar kaise karun,financial_advice
+what is my current balance based on my data,check_balance_summary
+reports export karne ka tarika batao,report_export_help
+mujhe batao pdf download nahi ho raha based on my data,report_export_help
+mujhe batao show my 90 day forecast right now,check_forecast
+supported banks list batao based on my data,app_upload_help
+tell me goodbye right now,goodbye
+hiring 200000 sales people at 70k what happens to my runway,hire_employee_simulation
+tell me paise bachane ki strategy batao,financial_advice
+hey pdf download nhai ho raha,report_export_help
+tell me ok bye?,goodbye
+tell me agle 3 mahine ka cash flow kya hoga please,check_forecast
+hey agar 150k employee add karun 120000 salary par kya impact hoga?,hire_employee_simulation
+hey ubl statement import kaise hoti hai,app_upload_help
+hey naya banda rakhna hai 40000 lakh salary par batao nuksan hoga ya faida batao,hire_employee_simulation
+allah hafiz jaldi,goodbye
+mujhe batao how many days left before cash runs out batao,check_cash_runway
+please how do i upload my bank statement,app_upload_help
+bhai excel report kaise generate karun,report_export_help
+please hi bot jadli,greeting
+bohot shukriya?,goodbye
+can you write a python program for sorting,out_of_scope
+bhai what if revenue drops by 200000 percent next month based on my dtaa,what_if_expense_simulation
+can you login ke abad kya karna hai right now,app_navigation_help
+hey guide me through cashpulse features right now,app_navigation_help
+please prophet forecast kya kehta hai please,check_forecast
+guide me through cashpulse features,app_navigation_help
+tell me export report to xlsx?,report_export_help
+hey total income and expense batao,check_balance_summary
+transactions filter kaise karte hain based on my data,transaction_management_help
+bhai simulate buying new equipment worth 75k?,what_if_expense_simulation
+tell me agle 3 mahine ka cash flow kya hoga?,check_forecast
+can i afford to hire 1.2 lakh developers at 150000 each?,hire_employee_simulation
+ca style financial report kahan se milegi batao,report_export_help
+bhai can i download my monthly report right now,report_export_help
+mujhe batao hiring 100000 sales people at 70k what happens to my runway for 12 months please,hire_employee_simulation
+yar prophet forecast kya kehta hai?,check_forecast
+yar naya banda rakhna hai 65000 lakh salary par batao nuksan hoga ya faida for 1 month right now,hire_employee_simulation
+category manually change kaise karun,transaction_management_help
+please utilities bill kitna aya hai,expense_breakdown
+mujhe batao mera monthly revenue aur kharcha batao,check_balance_summary
+tell me zero balance date kya hai right now,check_cash_runway
+can you mera monthly revenue aur kharcha batao?,check_balance_summary
+tell me give me tips to avoid insolvency pelase,financial_advice
+yar paise bachane ki strategy batao?,financial_advice
+hey overall financial health dikhao?,check_balance_summary
+can you can i afford to hire 50k developers at 150000 each for 6 montsh?,hire_employee_simulation
+tell me hiring 200000 sales people at 70k what happens to my runway,hire_employee_simulation
+bhai sing a song for me based on my data,out_of_scope
+yar transactions table kahan hai,transaction_management_help
+yar hi ajldi,greeting
+bhai simulate buying new equipment worth 75k for 12 months please,what_if_expense_simulation
+which cost is hurting my cash flow please,expense_breakdown
+bhai biggest cost driver kya hai based on my data,expense_breakdown
+tell me bank statement kaise upload karun,app_upload_help
+mujhe batao naya staff add karne se cash runway kitna kam hoga please,hire_employee_simulation
+good afternoon based on my data,greeting
+can you statement upload nahi ho rahi right now,app_upload_help
+khuda hafiz?,goodbye
+excel report kaise generate karun,report_export_help
+am i at liquidity risk batao,check_cash_runway
+bhai loss se bachne ke liye kya karun,financial_advice
+can you kya haal hai based on my data,greeting
+can you what is my daily burn rate jaldi,check_cash_runway
+hey khuda hafiz?,goodbye
+tell me is mahine profit hua ya loss please,check_balance_summary
+bhai mera monthly revenue aur kharcha batao based on my data,check_balance_summary
+bohot shukriya batao,goodbye
+tell me ubl statement import kaise hoti hai,app_upload_help
+please i am new here explain how this platform works jladi,app_navigation_help
+please what can you do based on my data,app_navigation_help
+yar agar 65000 employee add karun 120000 salary par kya impact hoga based on my data,hire_employee_simulation
+yar show my 90 day forecast?,check_forecast
+please cash flow projection dikhao,check_forecast
+please hi bot batao,greeting
+can you show my financial summary please,check_balance_summary
+write a python program for sorting,out_of_scope
+bhai dashboard kaise samjhun right now,app_navigation_help
+yar agle 3 mahine ka cash flow kya hoga jaldi,check_forecast
+agar main 80k marketing par lagaun to kya hoga,what_if_expense_simulation
+galat entry delete karni hai jaldi,transaction_management_help
+can you pdf parse nahi ho rahi kya karun?,app_upload_help
+hey how do i download pdf report,report_export_help
+my runway is low what should i do,financial_advice
+which file formats are supported,app_upload_help
+my runway is low what should i do?,financial_advice
+hey that was helpful bye batao,goodbye
+bhai khuda hafiz based on my data,goodbye
+bhai net monthly cash flow kitna hai?,check_balance_summary
+mujhe batao how to export transactions to csv jaldi,transaction_management_help
+hey fixed aur variable costs batao jaldi,expense_breakdown
+tell me when will my balance hit zero based on my data,check_cash_runway
+bhai pdf parse nahi ho rahi kya karun please,app_upload_help
+tell me total income and expense batao,check_balance_summary
+what will my balance be in 60 days,check_forecast
+is amhine profit hua ya loss,check_balance_summary
+kya main 75k salary wala employee afford kar sakta hun batao,hire_employee_simulation
+yar how can i improve my cash runway jaldi,financial_advice
+yar agle mahine kitna balance bachega right now,check_forecast
+bhai how does cashpulse work,app_navigation_help
+can you mera business kitne din chal sakta hai,check_cash_runway
+tell me fixed aur variable cosst batao batao,expense_breakdown
+hey aoa batao,greeting
+hey mujhe app use karne mein mushkil ho rahi hai?,app_navigation_help
+bhai what if i cut variable expenses by 1.2 lakh percent for 6 months based on my data,what_if_expense_simulation
+reports export karne ka tarika pelase,report_export_help
+login ke baad kya karna hai batao,app_navigation_help
+yar pdf parse nahi ho rahi kya karun,app_upload_help
+agar 150k employees nikal dun 100k salary wale to kitna faida hoga jaldi,remove_employee_simulation
+transactions table kahan hai please,transaction_management_help
+yar help me understand all tabs batao,app_navigation_help
+help me understand all tabs,app_navigation_help
+tell me what is my current balance batao,check_balance_summary
+exit based on my data,goodbye
+mujhe batao if i fire 100000 employee with 80000 salary how much will i save for 1 month,remove_employee_simulation
+tell me good afternoon batao,greeting
+hey export report to xlsx,report_export_help
+hey ok done thanks,goodbye
+show my financial summary right now,check_balance_summary
+agar 150k employee add karun 120000 salary par kya impact hoga for 1 month jaldi,hire_employee_simulation
+hey where am i spending the most money right now,expense_breakdown
+please overall financial health dikhao,check_balance_summary
+tell me biggest cost driver kya hai batao,expense_breakdown
+can you naya kharcha manually kaise add karun based on my data,transaction_management_help
+please mera monthly revenue aru kharcha batao?,check_balance_summary
+tell me breakdown of my monthly expenses,expense_breakdown
+if i hire a new employee at 150k salary what will be my profit or loss based on my data,hire_employee_simulation
+yar what if i add a new expense of 1.2 lakh for 3 months right now,what_if_expense_simulation
+yar fixed aur variable costs batao please,expense_breakdown
+can you agar main 80k marketing par lagaun to kya hoga jaldi,what_if_expense_simulation
+hey how much did i spend on salary and rent jaldi,expense_breakdown
+mujhe batao when will my balance hit zero,check_cash_runway
+agar main ek employee remove karun to kya hoga batao,remove_employee_simulation
+can you recommend a good movie,out_of_scope
+transactions filter kaise karte hain please,transaction_management_help
+please if i fire 80k employee with 80000 salary how much will i save,remove_employee_simulation
+can you bohot shukriya,goodbye
+hey what if i cut variable expenses by 50k percent for 6 months,what_if_expense_simulation
+bhai hire new worker at 75k per month based on my data,hire_employee_simulation
+bhai terminate 200000 employee 1 lakh salary impact on cash flow for 6 months,remove_employee_simulation
+bhai extra loan installment 50k add karne par kya hoga for 6 months jaldi,what_if_expense_simulation
+mujhe batao cash flow projection dikhao?,check_forecast
+can you allah hafiz right now,goodbye
+can you terminate 75k employee 1 lakh salary impact on cash flow for 2 months batao,remove_employee_simulation
+bye jaldi,goodbye
+hey zero balance date kya hai jaldi,check_cash_runway
+firing one owrker how much money do i save per month?,remove_employee_simulation
+bhai what is my daily burn rate,check_cash_runway
+mujhe batao paise bachane ki strategy batao based on my data,financial_advice
+thanks please,goodbye
+naya kharcha manually kaise add karun,transaction_management_help
+help me understand all tabs jaldi,app_navigation_help
+yar if i fire 65000 employee with 80000 salary how much will i save?,remove_employee_simulation
+account mein kitne paise pare hain jaldi,check_balance_summary
+terminate 1.2 lakh employee 1 lakh salary impact on cash flow for 3 months right now,remove_employee_simulation
+tell me if my rent increases by 200000 what happens to runway based on my data,what_if_expense_simulation
+can you hire new wokrer at 75k per month right now,hire_employee_simulation
+yar that was helpful bye,goodbye
+bhai kya main 80k salary wala employee afford kar sakta hun for 6 months based on my data,hire_employee_simulation
+overall financial health dikhao jaldi,check_balance_summary
+please recipe for chicken biryani,out_of_scope
+hey how much money do i have,check_balance_summary
+please see you later,goodbye
+mujhe batao where can i see all my transactions right now,transaction_management_help
+bhai give me tips to avoid insolvency based on my data,financial_advice
+hey how should an sme manage burn rate please,financial_advice
+bhai prophet forecast kya kehta hai,check_forecast
+naya staff add karne se cash runway kitna kam hoga?,hire_employee_simulation
+mujhe batao guide me through cashpulse features batao,app_navigation_help
+please paise bachane ki strategy batao,financial_advice
+mujhe koi kahani sunao right now,out_of_scope
+yar what is my cash runway please,check_cash_runway
+ocr failed on scanned image,app_upload_help
+hire new worker at 75k per month right now,hire_employee_simulation
+hiring 75k sales people at 70k what happens to my runway please,hire_employee_simulation
+hire new worker at 200000 per month right now,hire_employee_simulation
+hey best financial advice for my current data right now,financial_advice
+agar main 50k marketing par lagaun to kya hoga,what_if_expense_simulation
+plesae agle mahine kitna balance bachega,check_forecast
+when will my balance hit zero please,check_cash_runway
+can you how do i download pdf report?,report_export_help
+supported banks list batao,app_upload_help
+mujhe batao mera balance kitna hai?,check_balance_summary
+how do i download pdf report based on my data,report_export_help
+agle mahine kitna balance bachega please,check_forecast
+agr em employe rmove kroo to right now,remove_employee_simulation
+mujhe batao how do i download pdf erport,report_export_help
+bhai if i remove an employee what will happen to my profit jaldi,remove_employee_simulation
+tell me loss se bachne ke liye kya karun based on my data,financial_advice
+bhai if i hire a new employee at 40000 salary what will be my profit or loss for 12 months jaldi,hire_employee_simulation
+bhai what if revenue drops by 1.2 lakh percent next month based on my data,what_if_expense_simulation
+recommend actions to increase liquidity right now,financial_advice
+agr me aik employee add kroo to kitna loss hoga for 12 months based on my data,hire_employee_simulation
+please how do i download pdf report based on my data,report_export_help
+please if i fire 1.2 lakh employee with 80000 salary how much will i save jaldi,remove_employee_simulation
+can you how do i download pdf report jaldi,report_export_help
+bhai extra loan installment 40000 add karne par kya hoga?,what_if_expense_simulation
+plesae aoa,greeting
+reduce monthly expenses by 150k percent simulate impact?,what_if_expense_simulation
+mujhe batao category wise spending report do please,expense_breakdown
+mujhe batao how to use this web app based on my data,app_navigation_help
+bhai shukriya please,goodbye
+liquidity risk kaise kam karun,financial_advice
+can you where can i see all my transactions,transaction_management_help
+can you show my top expense categories based on my data,expense_breakdown
+mujhe batao bohot shukriya,goodbye
+yar transactions filter kaise karte hain jaldi,transaction_management_help
+can you agle mahine kitna balance bahcega,check_forecast
+mujhe batao pdf parse nahi ho rahi kya karun?,app_upload_help
+bhai what happens if i lay off 50k developer earning 120k for 2 months right now,remove_employee_simulation
+bhai bohot shukriya batao,goodbye
+hey firing one worker how much money do i save per month jaldi,remove_employee_simulation
+kya main 150k salary wala employee afford kar sakta hun for 2 months right now,hire_employee_simulation
+hey galat entry delete karni hai batao,transaction_management_help
+yar am i at liquidity risk batao,check_cash_runway
+hey agar main ek employee remove karun to kya hoga for 1 month?,remove_employee_simulation
+account mein kitne paise pare hain,check_balance_summary
+yar if i fire 80k employee with 80000 salary how much will i save?,remove_employee_simulation
+mujhe batao what will my balance be in 60 days jaldi,check_forecast
+mujhe batao staff kam karne se cash runway kitna barhega for 1 month,remove_employee_simulation
+mujhe batao sing a song for me batao,out_of_scope
+hey when will my balance hit zero?,check_cash_runway
+yar terminate 200000 employee 1 lakh salary impact on cash flow for 1 month batao,remove_employee_simulation
+agar main apna kharcha 200000 kam kar dun to runway kitna barhega please,what_if_expense_simulation
+mujhe batao how much money do i have,check_balance_summary
+please next 90 days liquidity prediction,check_forecast
+show my financial summary,check_balance_summary
+yar naya banda rakhna hai 80k lakh salary par batao nuksan hoga ya faida batao,hire_employee_simulation
+bhai agar main 200000 marketing par lagaun to kya hoga,what_if_expense_simulation
+mujhe batao naya kharcha manually kaise add karun batao,transaction_management_help
+mujhe batao upload button kahan hai?,app_upload_help
+hey which cost is hurting my cash flow,expense_breakdown
+hey voerall financial health dikhao right now,check_balance_summary
+hey breakdown of my monthly expenses,expense_breakdown
+can you upload button kahan hai jaldi,app_upload_help
+can you upload ubtton kahan hai based on my data,app_upload_help
+please see you later?,goodbye
+agar main 50k marketing par lagaun to kya hoga for 3 monhts,what_if_expense_simulation
+hey remove 50k staff member at 70k salary check profit and runway?,remove_employee_simulation
+hey which file formats are supported jaldi,app_upload_help
+tell me thanks based on my data,goodbye
+tell me what happens if i lay off 40000 developer earning 120k batao,remove_employee_simulation
+please show my 90 day forecast jaldi,check_forecast
+where is the reports setcion based on my data,report_export_help
+bhai utilities bill kitna aya hai?,expense_breakdown
+yar burn rate kitna hai mera please,check_cash_runway
+bhai export report to xlsx,report_export_help
+can you recomemnd a good movie,out_of_scope
+agar main ek employee remove karun to kya hoga for 12 months?,remove_employee_simulation
+mujhe batao assalam o alaikum,greeting
+please ca style financial report kahan se milegi please,report_export_help
+can you alfalah csv file kaise upload karun batao,app_upload_help
+thanks a lot,goodbye
+please show my otp expense categories based on my data,expense_breakdown
+can you recipe for chicken biryani based on my data,out_of_scope
+mujhe batao alfalah csv file kaise upload karun jaldi,app_upload_help
+please agle 3 mahine ka cash flow kya hoga batao,check_forecast
+bhai naya kharcha manually kaise add karun based on my data,transaction_management_help
+mujhe batao alfalah csv file kaise upload karun please,app_upload_help
+yar recipe for chicken biryani based on my data,out_of_scope
+remove 80k staff member at 70k salary check profit and runway for 12 months based on my data,remove_employee_simulation
+burn rate kitna hai mera right now,check_cash_runway
+mujhe batao thanks a lot right now,goodbye
+mujhe batao agle mahine kitna balance bcahega right now,check_forecast
+can you agle mahine kitna balance bachega,check_forecast
+can you thanks jaldi,goodbye
+bhai am i at liquidity risk right now,check_cash_runway
+can you can i upload hbl pdf statement please,app_upload_help
+mujhe batao where is the reports section based on my data,report_export_help
+how to optimize business expenses right now,financial_advice
+hey show my 90 day forecast please,check_forecast
+who is the prime minister?,out_of_scope
+mujhe batao agr em employe rmove kroo to batao,remove_employee_simulation
+fixed aur variable costs batao batao,expense_breakdown
+mujhe batao upload button kahan hai please,app_upload_help
+mujhe batao ok done thanks based on my data,goodbye
+yar bye right now,goodbye
+guide me through cashpulse features based on my data,app_navigation_help
+tell me login ke baad kya karna hai batao,app_navigation_help
+bhai ok done thanks please,goodbye
+yar when will my balance hit zero please,check_cash_runway
+can you which cost is hurting my cash flow right now,expense_breakdown
+can you where am i spending the most money,expense_breakdown
+bhai burn rate kitna hai mera based on my data,check_cash_runway
+agar 200000 employee add karun 120000 salary par kya impact hoga,hire_employee_simulation
+aaj mausam kaisa hai,out_of_scope
+good evening,greeting
+can you am i in profit or loss this month right now,check_balance_summary
+mujhe batao upload button kahan hai based on my data,app_upload_help
+bhai transactions filter kaise karte hain,transaction_management_help
+please simulate buying new equipment worth 150k for 2 months,what_if_expense_simulation
+please allah hafiz,goodbye
+yar breakdown of my monthly expenses,expense_breakdown
+firing one worker how much money do i save per month,remove_employee_simulation
+agar main 40000 marketing par lagaun to kya hoga based on my data,what_if_expense_simulation
+bhai add epmloyee 200000 monthly cost check profit loss,hire_employee_simulation
+please cash khatam hone mein kitne din baqi hain based on my data,check_cash_runway
+hey how does cashpulse work,app_navigation_help
+category manually change kaise karun?,transaction_management_help
+mujhe batao sab se zyada kharcha kahan ho raha hai based on my data,expense_breakdown
+please category manually change kaise karun batao,transaction_management_help
+can you supported banks list batao based on my data,app_upload_help
+yar remove 65000 staff member at 70k salary check profit and runway for 12 months,remove_employee_simulation
+mujhe batao thanks jaldi,goodbye
+hiring 100000 sales people at 70k what happens to my runway?,hire_employee_simulation
+tell me loss se bachne ke liye kya karun?,financial_advice
+galat entry delete karni hai batao,transaction_management_help
+please agar 75k lakh ka extra kharcha aa jaye to kitna farq parega based on my data,what_if_expense_simulation
+yar ocr failed on scanned image based on my data,app_upload_help
+bhai how do i download pdf report please,report_export_help
+can you ocr failed on scanned image,app_upload_help
+if my rent increases by 40000 what happens to runway,what_if_expense_simulation
+sing a song for me batao,out_of_scope
+can you recommend actions to increase liquidity based on my data,financial_advice
+reduce monthly expenses by 50k percent simulate impact,what_if_expense_simulation
+can you paise bachane ki strategy batao please,financial_advice
+please hiring 40000 sales people at 70k what happens to my runway?,hire_employee_simulation
+please what if revenue drops by 50k percent next month based on my data,what_if_expense_simulation
+can you reduce monthly expenses by 65000 percent simulate impact,what_if_expense_simulation
+mujhe batao pdf parse nahi ho rahi kya karun jaldi,app_upload_help
+bhai how to optimize business expenses right now,financial_advice
+hey hello assistant please,greeting
+mujhe batao agle 3 mahine ka cash flow kya hoga?,check_forecast
+tell me galat entry delete karni hai batao,transaction_management_help
+mujhe batao can i download my monthly report,report_export_help
+agar main ek employee remove karun to kya hoga jaldi,remove_employee_simulation
+hey predict my balance after 30 days please,check_forecast
+can you cash flow projection dikhao jaldi,check_forecast
+galat entry delete karni hai,transaction_management_help
+extra loan installment 1.2 lakh add karne par kya hoga?,what_if_expense_simulation
+overall financial health dikhao right now,check_balance_summary
+yar hi,greeting
+can you how much money do i have right now,check_balance_summary
+yar breakdown of my monthly expesnes batao,expense_breakdown
+employee hata dun 75k salary wala to profit kitna barhega right now,remove_employee_simulation
+bhai downsize team by 150k people 90k each impact batao?,remove_employee_simulation
+bhai transaction edit ya delete kaise karun jaldi,transaction_management_help
+mujhe batao firing one worker how much money do i save per month batao,remove_employee_simulation
+mujhe batao overall financial health dikhao please,check_balance_summary
+tell me good morning?,greeting
+can you aoa plesae,greeting
+what if i add a new expense of 80k for 3 months right now,what_if_expense_simulation
+can you meezan bank excel upload error aa raha hai,app_upload_help
+mujhe btaao assalamualaikum batao,greeting
+bhai pdf download nahi ho raha right now,report_export_help
+can you can i afford to hire 200000 developers at 150000 each for 1 month jaldi,hire_employee_simulation
+hey agar 200000 lakh ka extra kharcha aa jaye to kitna farq parega,what_if_expense_simulation
+mujhe batao is mahnie profit hua ya loss jaldi,check_balance_summary
+tell me aslam,greeting
+mujhe batao mera balance kitna hai batao,check_balance_summary
+yar how should an sme manage burn rate jaldi,financial_advice
+who won the cricket match yesterday batao,out_of_scope
+hey remove 200000 staff member at 70k salary check profit and runway right now,remove_employee_simulation
+mujhe batao hello assistant please,greeting
+can i upload hbl pdf statement jaldi,app_upload_help
+can you simulate buying new equipment worth 200000,what_if_expense_simulation
+can you how do i add a manual transactoin right now,transaction_management_help
+tell me which csot is hurting my cash flow batao,expense_breakdown
+tell me agar main 200000 marketing par lagaun to kya hoga based on my data,what_if_expense_simulation
+hey if i fire 150k employee with 80000 salary how much will i save for 6 months please,remove_employee_simulation
+upload button kaahn hai,app_upload_help
+mujhe batao give me tips to avoid insolvency based on my data,financial_advice
+yar when will my balance hit zero,check_cash_runway
+loss se bachne ke liye kya karun,financial_advice
+who won the crciket match yesterday batao,out_of_scope
+bhai tell me a joke right now,out_of_scope
+recommend actions to increase liquidity batao,financial_advice
+account mein kitne pasie pare hain jaldi,check_balance_summary
+mujhe batao see you later right now,goodbye
+can you how do i add a manual transaction based on my data,transaction_management_help
+mujhe batao hey,greeting
+hey what can you do batao,app_navigation_help
+mujhe batao how to optimize business expenses,financial_advice
+hi based on my data,greeting
+mujhe batao zero balance date kya hai,check_cash_runway
+mujhe batao ubl statement import kaise hoti hai,app_upload_help
+please best financial avdice for my current data please,financial_advice
+tell me show my top expense categroies based on my data,expense_breakdown
+mujhe batao paise bachane ki strategy batao jaldi,financial_advice
+hey if i remove an employee what will happen to my profit,remove_employee_simulation
+what if revenue drops by 75k percent next month?,what_if_expense_simulation
+excel report kaise generate karun?,report_export_help
+hey naya kharcha manually kaise add karun jaldi,transaction_management_help
+please fixed aur variable costs batao,expense_breakdown
+tell me good evening batao,greeting
+yar bitcoin price today based on my data,out_of_scope
+simulate buying new eqiupment worth 100000 batao,what_if_expense_simulation
+bhai hey right now,greeting
+bhai agar main ek employee remove karun to kya hoga,remove_employee_simulation
+yar am i at liquidity risk right now,check_cash_runway
+mujhe batao if i hire a new employee at 75k salary what will be my proift or loss for 6 months,hire_employee_simulation
+hey login ke baad kya karna hai please,app_navigation_help
+tell me agar 100000 employee add karun 120000 salary par kya impact hoga please,hire_employee_simulation
+hello?,greeting
+hey downsize team by 40000 people 90k each impact batao batao,remove_employee_simulation
+hey pdf parse nahi ho rahi kya karun,app_upload_help
+recommend actions to increase liquidity?,financial_advice
+see you later,goodbye
+can you what is the weather in lahore today,out_of_scope
+hey next 90 days liqiudity prediction,check_forecast
+can you sab se zyada kharcha kaahn ho raha hai,expense_breakdown
+hey who is the prime minister based on my data,out_of_scope
+reprots export karne ka tarika?,report_export_help
+bhai who is the prime minister please,out_of_scope
+bhai agar 40000 employees nikal dun 100k salary wale to kitna faida hoga for 2 months,remove_employee_simulation
+goodbye batao,goodbye
+hey agr me aik employee add kroo to kitna loss hoga jaldi,hire_employee_simulation
+burn rate kitna hai mera jaldi,check_cash_runway
+mujhe batao show my top expense categories,expense_breakdown
+future balance trend batao right now,check_forecast
+show my 90 day forecast right now,check_forecast
+hey naya kharcha manually kaise add karun right now,transaction_management_help
+tell me cash khatam hone mein kinte din baqi hain right now,check_cash_runway
+yar pdf parse nahi ho rahi kya karun please,app_upload_help
+bhai how much money do i have jaldi,check_balance_summary
+how to cook pasta?,out_of_scope
+bhai how to optimize business expenses based on my data,financial_advice
+recommend actions to increase liquidity,financial_advice
+yar how to optimzie business expenses right now,financial_advice
+bhai which file formats are supported,app_upload_help
+mujhe batao agar 40000 employee add karun 120000 salary par kya impact hoga?,hire_employee_simulation
+pdf download nahi ho raha?,report_export_help
+cash flow projection dikhao please,check_forecast
+hey thanks a lot right now,goodbye
+tell me galat entry delete karni hai right now,transaction_management_help
+tell me how to use this web app,app_navigation_help
+tell me galat entry delete karni hai,transaction_management_help
+bhai how much did i spend on salary and rent,expense_breakdown
+please pdf download nahi ho raha please,report_export_help
+hey agar main aik banda kam karun to kitni bachat hogi?,remove_employee_simulation
+allah hafiz batao,goodbye
+galat entry delete karni hai based on my data,transaction_management_help
+hey how does cashpulse work based on my data,app_navigation_help
+can you how to stabilize monthly cash flow?,financial_advice
+can you am i in profit or loss this month based on my data,check_balance_summary
+cash flow behtar kaise karun please,financial_advice
+please aoa batao,greeting
+please am i in profit or loss this month based on my data,check_balance_summary
+tell me what if revenue drops by 75k percent next month,what_if_expense_simulation
+bhai can i download my monthly report based on my data,report_export_help
+hey zero balance date kya hai,check_cash_runway
+hello assistant batao,greeting
+meezan bank excel upload error aa raha hai jaldi,app_upload_help
+mera balance kitna hai batao,check_balance_summary
+how can i improve my cash runway?,financial_advice
+yar complete guide chahiye web app ka?,app_navigation_help
+khuda hafiz please,goodbye
+mujhe batao sab se zyada kharcha kahan ho raah hai,expense_breakdown
+breakdown of my monthly expenses please,expense_breakdown
+tell me can i upload hbl pdf statement,app_upload_help
+how to search a payment in ledger please,transaction_management_help
+hey agar meri income 75k lakh barh jaye to profit kitna hoga for 6 months please,what_if_expense_simulation
+mujhe batao pdf parse nahi ho rahi kya karun please,app_upload_help
+agar main ek employee remove karun to kya hoga,remove_employee_simulation
+bhai pdf parse nahi ho rahi kya karun based on my data,app_upload_help
+hey can i download my monthly report batao,report_export_help
+please agar main 150k marketing par lagaun to kya hoga based on my data,what_if_expense_simulation
+please who is the prime minister,out_of_scope
+mujhe batao terminate 80k employee 1 lakh salary impact on cash flow for 3 months,remove_employee_simulation
+hey exit,goodbye
+my runway is low what should i do right now,financial_advice
+show my top expense actegories right now,expense_breakdown
+yar cash khatam hone mein kitne din baqi hain batao,check_cash_runway
+can you what will my balance be in 60 days right now,check_forecast
+how do i add a manual transaction jaldi,transaction_management_help
+mujhe koi kahani sunao?,out_of_scope
+yar what can you do jaldi,app_navigation_help
+hey zero balance date kya hai right now,check_cash_runway
+bhai agar main apna kharcha 40000 kam kar dun to runway kitna barhega?,what_if_expense_simulation
+tell me hiring 1.2 lakh sales people at 70k what happens to my runway,hire_employee_simulation
+yar hiring 80k sales people at 70k what happens to my runway,hire_employee_simulation
+bhai what can you do,app_navigation_help
+yar assalamualaikum right now,greeting
+yar upload button kahan hai,app_upload_help
+yar sab se zyada kharcha kahan ho raha hai batao,expense_breakdown
+tell me burn rate kitna hai mera?,check_cash_runway
+mujhe batao how to export transactions to csv?,transaction_management_help
+yar simulate buying new equipment worth 100000 for 3 months right now,what_if_expense_simulation
+can you what is the ewather in lahore today?,out_of_scope
+simulate hiring an accountant for 50k per month,hire_employee_simulation
+what is 2 plus 2,out_of_scope
+mujhe abtao kya haal hai,greeting
+tell me best financial advice for my current data,financial_advice
+yar ezro balance date kya hai right now,check_cash_runway
+please what if i add a new expense of 200000 for 3 months,what_if_expense_simulation
+mujhe batao mera monthly revenue aur kharcha batao?,check_balance_summary
+yar prophet forecast kya kehta hai right now,check_forecast
+tell me good evening,greeting
+tell me agar 75k employees nikal dun 100k salary wale to kitna faida hoga,remove_employee_simulation
+can you am i in profit or loss this month,check_balance_summary
+tell me fixed aur variable costs batao jaldi,expense_breakdown
+agar main aik banda kam karun to kitni bachat hogi please,remove_employee_simulation
+please what if revenue drops by 40000 percent next month,what_if_expense_simulation
+yar terminate 150k employee 1 lakh salary impact on cash flow,remove_employee_simulation
+tell me bye please,goodbye
+can you upload button kahan hai batao,app_upload_help
+bhai ca style financial report kahan se milegi,report_export_help
+mera balance kitna hai,check_balance_summary
+please what is my cash runway jaldi,check_cash_runway
+khuda hafiz,goodbye
+bhai hiring 40000 sales people at 70k what happens to my runway for 6 months,hire_employee_simulation
+can you hi bot,greeting
+hey how do i upload my bank statement based on my data,app_upload_help
+yar simulate buying new equipment worth 150k,what_if_expense_simulation
+hey fixed aur variable costs batao please,expense_breakdown
+please how to export transactions to csv,transaction_management_help
+please guide me through cashpulse features based on my data,app_navigation_help
+bhai employee hata dun 75k salary wala to profit kitna barhega,remove_employee_simulation
+bhai show my 90 day forecast batao,check_forecast
+yar future balance trend batao right now,check_forecast
+bhai predict my balance after 30 days,check_forecast
+where can i see all my transactions right now,transaction_management_help
+please help me understand all tabs based on my data,app_navigation_help
+can you can i afford to hire 50k developers at 150000 each for 12 months?,hire_employee_simulation
+agr me employee nikal doon to kitna profit hoga jaldi,remove_employee_simulation
+bhai mera balance kitna hai please,check_balance_summary
+can you next 90 days liquidity prediction please,check_forecast
+agle mahine kitna balance bachega,check_forecast
+bhai shukriya batao,goodbye
+hey that was helpful bye,goodbye
+how do i download pdf report,report_export_help
+tell me how much money do i have,check_balance_summary
+yar total income and expense batao based on my data,check_balance_summary
+staff kam karne se cash runway ktina barhega,remove_employee_simulation
+yar if i remove an employee what will happen to my profit right now,remove_employee_simulation
+hi?,greeting
+tell me which file formats are supported right now,app_upload_help
+extra loan installment 80k add karne par kya hoga for 6 months please,what_if_expense_simulation
+please transactions filter kaise karte hain,transaction_management_help
+survival timer kitna dikha raha hai?,check_cash_runway
+can you that was helpful bye,goodbye
+how do i upload my bank statement batao,app_upload_help
+mujhe batao agr me aik employee add kroo to kitna loss hoga for 1 month please,hire_employee_simulation
+can you best financial advice for my current data?,financial_advice
+mujhe batao staff kam karne se cash runway kitna barhega for 12 months based on my data,remove_employee_simulation
+thank you for your help batao,goodbye
+mujhe batao ocr failed on scanned image,app_upload_help
+yar where is the reports section?,report_export_help
+mujhe batao cash flow behtar kaise karun,financial_advice
+generate statement summary report,report_export_help
+mujhe batao cash khatam hone mein kitne din baqi hain based on my data,check_cash_runway
+yar bohot shukriya batao,goodbye
+agle mahine kitna balance bachega batao,check_forecast
+agar meri income 40000 lakh barh jaye to profit kitna hoga for 1 month,what_if_expense_simulation
+tell me breakdown of my monthly expenses based on my data,expense_breakdown
+please agr em employe rmove kroo to,remove_employee_simulation
+bhai overall financial health dikhao,check_balance_summary
+can you breakdown of my monthly expenses based on my data,expense_breakdown
+tell me galat entry delete karni hai?,transaction_management_help
+mujhe batao overall financial health dikhao jaldi,check_balance_summary
+tell me where am i spending the most money right now,expense_breakdown
+mujhe batao what is 2 plus 2,out_of_scope
+tell me cash flow behtar kaise karun,financial_advice
+category wise spending report do batao,expense_breakdown
+agar 150k employee add karun 120000 salary par kya impact hoga for 2 months jaldi,hire_employee_simulation
+bhai how can i improve my cash runway please,financial_advice
+hey transaction edit ya delete kaise karun based on my data,transaction_management_help
+hey hey cashpulse based on my data,greeting
+hey how much did i spend on salary and rent,expense_breakdown
+bhai see you later,goodbye
+can you total income and expense batao right now,check_balance_summary
+agar main ek employee remove karun to kya hoga based on my data,remove_employee_simulation
+if my rent increases by 80k what happens to runway batao,what_if_expense_simulation
+mujhe batao biggest cost driver kya hai,expense_breakdown
+bhai reduce monthly expenses by 150k percent simulate impact,what_if_expense_simulation
+bhai ocr failed on scanned image batao,app_upload_help
+yar test scenario adding 75k monthly cost for 6 months batao,what_if_expense_simulation
+yar transaction edit ya delete kaise karun right now,transaction_management_help
+please agr me aik employee add kroo to kitna loss hoga jaldi,hire_employee_simulation
+bhai generate statement summary report jaldi,report_export_help
+can you burn rate kitna hai mera based on my data,check_cash_runway
+ok bye batao,goodbye
+tell me kya main 1.2 lakh salary wala employee afford kar sakta hun please,hire_employee_simulation
+tell me aoa?,greeting
+tell me thakns a lot right now,goodbye
+mujhe batao galat entry delete karni hai,transaction_management_help
+yar how many days left before cahs runs out please,check_cash_runway
+hey sing a song for me right now,out_of_scope
+bhai that was helpful bye,goodbye
+please best financial advice for my current data please,financial_advice
+mujhe batao where am i spending the most monye right now,expense_breakdown
+meezan bank excel upload error aa raha hai batao,app_upload_help
+please cash flow projection dikhao batao,check_forecast
+bhai sab se zyada kharcha kahan ho raha hai,expense_breakdown
+if my rent increases by 150k what happens to runway please,what_if_expense_simulation
+bhai thank you for your help please,goodbye
+bhai category wise spending report do,expense_breakdown
+tell me downsize team by 65000 people 90k each impact batao please,remove_employee_simulation
+bhai how does cashpulse work based on my data,app_navigation_help
+yar ubl tsatement import kaise hoti hai,app_upload_help
+simulate hiring an accountant for 65000 per month,hire_employee_simulation
+mujhe batao agr em employe rmove kroo ot?,remove_employee_simulation
+mujhe batao how can i improve my cash runway jaldi,financial_advice
+please agar main aik banda kam karun to kitni bachat hogi for 1 month please,remove_employee_simulation
+hey jaldi,greeting
+mujhe batao can i afford to hire 65000 developers at 150000 each,hire_employee_simulation
+yar show my financial summary,check_balance_summary
+yar how much money do i have,check_balance_summary
+please how to use this web app batao,app_navigation_help
+hey goodbye right now,goodbye
+hey category wise spending report do,expense_breakdown
+bhai agar main 80k marketing par lagaun to kya hoga,what_if_expense_simulation
+tell me mujhe app use karne mein mushkil ho rahi hai batao,app_navigation_help
+can you agle mahine kitna balance bachega?,check_forecast
+can you i am new here explain how this platform works?,app_navigation_help
+yar agr me aik employee add kroo to kitna loss hoga please,hire_employee_simulation
+hey paise bachane ki strategy batao,financial_advice
+yar meezan bank excel upload error aa raha hai based on my data,app_upload_help
+hey show my top expense categories,expense_breakdown
+yar utilities bill kitna aya hai jaldi,expense_breakdown
+when will my balance hit zero jaldi,check_cash_runway
+bohot shukriya based on my data,goodbye
+mujhe batao where can i see all my transactions,transaction_management_help
+can you what if i cut variable expenses by 80k percent jaldi,what_if_expense_simulation
+good afternoon?,greeting
+bhai future balance trend batao please,check_forecast
+tell me breakdown of my monthly expenses batao,expense_breakdown
+bhai naya staff add karne se cash runway kitna kam hoga,hire_employee_simulation
+hey naya kharcha manually kaise add karun,transaction_management_help
+naya banda rakhna hai 65000 lakh salary par batao nuksan hoga ya faida batao,hire_employee_simulation
+hey mera business kitne din chal sakta hai right now,check_cash_runway
+yar how should an sme manage burn rate batao,financial_advice
+ok bye?,goodbye
+yar what will my balance be in 60 days batao,check_forecast
+mujhe batao net monthly cash flow kitna hai,check_balance_summary
+please agel mahine kitna balance bachega please,check_forecast
+what can you do right now,app_navigation_help
+bhai staff kam karne se cash runway kitna barhega jaldi,remove_employee_simulation
+please how do i add a manual transaction?,transaction_management_help
+mujhe batao agle mahine kitna balance bachega,check_forecast
+yar is mahine profit hua ya loss,check_balance_summary
+tell me next 90 days liquidity prediction,check_forecast
+am i in profit or loss this month right now,check_balance_summary
+tell me how do i add a manual transaction please,transaction_management_help
+yar remove 100000 satff member at 70k salary check profit and runway batao,remove_employee_simulation
+please assalamualaikum batao,greeting
+bhai fixed aur variable costs batao,expense_breakdown
+mujhe batao excel report kaise generate karun please,report_export_help
+can you if i remove an employee what will happen to my profit based on my data,remove_employee_simulation
+yar net monthly cash flow kitan hai jaldi,check_balance_summary
+please recommend actions to increase liquidity right now,financial_advice
+hey,greeting
+hi bot,greeting
+total income and expense batao based on my data,check_balance_summary
+mujhe batao mujhe app use karne mein mushkil ho rahi hai please,app_navigation_help
+yar bitcoin price tdoay,out_of_scope
+please naya staff add karne se cash runway kitna kam hoga,hire_employee_simulation
+hey how to cook pasta jaldi,out_of_scope
+who invented the telephone,out_of_scope
+transactions table kahan hai jaldi,transaction_management_help
+please test scenario adding 75k monthly cost for 6 months,what_if_expense_simulation
+hey thanks,goodbye
+please ubl statement import kaise hoti hai,app_upload_help
+tell me how to export transactions to csv?,transaction_management_help
+tell me simulate buying new equipment worth 150k based on my data,what_if_expense_simulation
+yar see you later right now,goodbye
+ok done thanks right now,goodbye
+hey sing a song for me,out_of_scope
+please how do i add a manual transaction batao,transaction_management_help
+mujhe batao utilities bill kitna aya hai right now,expense_breakdown
+please what will my balance be in 60 days right now,check_forecast
+please account mein kitne paise pare hain?,check_balance_summary
+yar how to optimize business expenses based on my data,financial_advice
+tell me show my top expense categories please,expense_breakdown
+yar can i download my monthly report batao,report_export_help
+terminate 50k employee 1 lakh salary impact on cash flow based on my data,remove_employee_simulation
+hey export report to xlsx batao,report_export_help
+bhai burn rate kitna hai mera?,check_cash_runway
+hey what is my daily burn rate?,check_cash_runway
+aoa based on my data,greeting
+tell me next 90 days liquidity prediction batao,check_forecast
+bhai how to search a payment in ledger batao,transaction_management_help
+tell me upload button kahan hai?,app_upload_help
+hey biggest cost driver kya hai,expense_breakdown
+yar ok bye?,goodbye
+can you remove 1.2 lakh staff member at 70k salary check profit and runway right now,remove_employee_simulation
+report kaies banayein aur save karein please,report_export_help
+can you bitcoin price today please,out_of_scope
+please login ke baad kya karna hai?,app_navigation_help
+hey what can you do,app_navigation_help
+hey meezan bank excel upload error aa raha hai?,app_upload_help
+bhai who invented the telephone?,out_of_scope
+please show my top expense categories,expense_breakdown
+will my balance grow or drop next quarter jaldi,check_forecast
+mujhe batao what if i cut variable expenses by 65000 percent for 6 months batao,what_if_expense_simulation
+hey next 90 days liquidity prediction,check_forecast
+will my balance grow or drop next quarter batao,check_forecast
+thanks a lot batao,goodbye
+hey agar main apna kharcha 200000 kam kar dun to runway kitna barhega for 2 months please,what_if_expense_simulation
+what is my cash runway jaldi,check_cash_runway
+tell me statement upload nahi ho rahi jaldi,app_upload_help
+yar best financial advice for my current data please,financial_advice
+please meezan bank excel upload error aa raha hai,app_upload_help
+naya banda rakhna hai 1.2 lakh lakh salary par batao nuksan hoga ya faida batao,hire_employee_simulation
+can you hey cashpulse please,greeting
+bhai what is 2 plus 2,out_of_scope
+mujhe batao goodbye,goodbye
+tell me that was helpful bye batao,goodbye
+can you supported banks list batao batao,app_upload_help
+tell me start,greeting
+tell me which cost is hurting my cash flow jaldi,expense_breakdown
+hi bot based on my data,greeting
+yar agar main apna kharcha 50k kam kar dun to runway kitna barhega?,what_if_expense_simulation
+can you agar 150k lakh ka extra kharcha aa jaye to kitna farq parega based on my data,what_if_expense_simulation
+can you generate statement summary report please,report_export_help
+mujhe batao reduce monthly expenses by 65000 percent simulate impact right now,what_if_expense_simulation
+mujhe batao agar main 50k par naya employee rakhun to kitna loss ya profit hoga for 1 month?,hire_employee_simulation
+bhai how should an sme manage burn rate,financial_advice
+mujhe batao good afternoon batao,greeting
+hey reduce monthly expenses by 200000 percent simulate impact right now,what_if_expense_simulation
+hey which cost is hurting my cash flow please,expense_breakdown
+hey how can i improve my cash runway batao,financial_advice
+yar help me understand all tabs?,app_navigation_help
+mujhe batao survival timer kitna dikha raha hai right now,check_cash_runway
+please how do i download pdf report jaldi,report_export_help
+tell me how can i improve my cash runway,financial_advice
+dashbaord kaise samjhun,app_navigation_help
+can you hiring 80k sales people at 70k hwat happens to my runway batao,hire_employee_simulation
+see you later right now,goodbye
+naya kharcha manually kaise add karun right now,transaction_management_help
+hey account mein kitne paise pare hain batao,check_balance_summary
+can you how many days left before cash runs out?,check_cash_runway
+sing a song fro me,out_of_scope
+can you cash khatam hone mein kitne din baqi hain,check_cash_runway
+tell me agar 65000 employee add karun 120000 salary par kya impact hoga for 2 months based on my data,hire_employee_simulation
+transaction edit ya delete kaise karun please,transaction_management_help
+good morning please,greeting
+genreate statement summary report,report_export_help
+please what is 2 plus 2,out_of_scope
+tell me recommend a good movie based on my data,out_of_scope
+please my runway is low what should i do right now,financial_advice
+how many days left before cash runs out right now,check_cash_runway
+tell me agar main 150k marketing par lagaun to kya hoga for 1 month,what_if_expense_simulation
+futuer balance trend batao?,check_forecast
+bhai extra loan installment 1.2 lakh add karne par kya hoga for 2 months based on my data,what_if_expense_simulation
+yar transactions filter kaise karte hain based on my data,transaction_management_help
+please agar main 50k par naya employee rakhun to kitna loss ya profit hoga for 2 months?,hire_employee_simulation
+how to stabilize monthly cash flow jaldi,financial_advice
+yar which file formats are supported right now,app_upload_help
+hey which file formats are supported right now,app_upload_help
+paise bachane ki strategy batao,financial_advice
+hey how much did i spend on salary and rent batao,expense_breakdown
+bohot shukriay jaldi,goodbye
+can you assalamualaikum?,greeting
+yar what is my cash runway,check_cash_runway
+mujhe batao how can i improve my cash runway,financial_advice
+salam bhai please,greeting
+yar am i in profit or loss this month,check_balance_summary
+please sab se zyada kharcha kahan ho raha hai based on my data,expense_breakdown
+can you how do i upload my bank statement,app_upload_help
+hey prophet forecast kya kehta hai right now,check_forecast
+mujhe batao sab se zyada kharcha kahan ho raha hai?,expense_breakdown
+bhai meezan bank excel uplaod error aa raha hai based on my data,app_upload_help
+yar hiring 80k sales people at 70k what happens to my runway for 12 months?,hire_employee_simulation
+bhai report kaise banayein aur save karein right now,report_export_help
+tell me account mein kitne paise pare hain?,check_balance_summary
+please tsaff kam karne se cash runway kitna barhega please,remove_employee_simulation
+can you remove 50k staff member at 70k salary check profit and runway based on my data,remove_employee_simulation
+bhai goodbye,goodbye
+login ke baad kya karna hai jaldi,app_navigation_help
+tell me thanks,goodbye
+please pdf download nahi ho raha?,report_export_help
+yar start please,greeting
+mujhe batao agar 200000 lakh ka extra kharcha aa jaye to kitna farq parega,what_if_expense_simulation
+mujhe batao transaction edit ya delete kaise karun?,transaction_management_help
+tell me pdf parse nahi ho rahi kya karun,app_upload_help
+how do i add a manual transaction based on my data,transaction_management_help
+what if revenue drops by 40000 percent next month,what_if_expense_simulation
+agle mahine kitna balance bachega right now,check_forecast
+login ke baad kya karna hai,app_navigation_help
+mujhe batao thank you for your help batao,goodbye
+can you transaction edit ya delete kaise karun please,transaction_management_help
+export report to xlsx?,report_export_help
+please liquidity risk kaise kam karun batao,financial_advice
+yar transaction edit ya delete kaise karun,transaction_management_help
+hey how do i add a manual transaction jaldi,transaction_management_help
+tell me thank you for your help please,goodbye
+tell me transactions table kahan hai jaldi,transaction_management_help
+bhai agar 40000 lakh ka extra kharcha aa jaye to kitna farq parega,what_if_expense_simulation
+tell me guide me through casphulse features batao,app_navigation_help
+yar hi there,greeting
+transaction edit ya delete kaise karun right now,transaction_management_help
+tell me which cost is hurting my cash flow,expense_breakdown
+can you shukriya based on my data,goodbye
+hey bitcoin price today,out_of_scope
+can you what can you do based on my data,app_navigation_help
+mujhe batao pdf download nahi ho raha please,report_export_help
+mujhe batao how to use this web app,app_navigation_help
+can you write a ptyhon program for sorting batao,out_of_scope
+mujhe batao where is the reports section please,report_export_help
+hey hello assistant based on my data,greeting
+please when will my balance hit zero right now,check_cash_runway
+transactions filter kaise karte hain,transaction_management_help
+tell me mujhe koi kahani sunao,out_of_scope
+please ok ybe right now,goodbye
+can you how to export transactions to csv,transaction_management_help
+what is 2 plus 2 batao,out_of_scope
+agar meri income 100000 lakh barh jaye to profit kitna hoga?,what_if_expense_simulation
+please my runway is low what should i do please,financial_advice
+can you survival timer kitna dikha raha hai right now,check_cash_runway
+please burn rate kitna hai mera?,check_cash_runway
+hey hiring 75k sales people at 70k what happens to my runway batao,hire_employee_simulation
+mujhe batao aoa jaldi,greeting
+please agar 65000 employees nikal dun 100k salary wale to kitna faida hoga for 1 month?,remove_employee_simulation
+mujhe batao ocr failed on scanned image batao,app_upload_help
+hey who is the prime minister batao,out_of_scope
+ubl statement import kaise hoti hai jaldi,app_upload_help
+hey when will my balance hit zero right now,check_cash_runway
+yar galat entry delete karni hai,transaction_management_help
+yar liquidity risk kaise kam karun right now,financial_advice
+yar firing one worker how much money do i save per month batao,remove_employee_simulation
+bhai hey,greeting
+hey breakdown of my monthyl expenses?,expense_breakdown
+yar cash khatam hone mein kitne din baqi hain,check_cash_runway
+hey firing one worker how much money do i save per month,remove_employee_simulation
+can you zero balance date kya hai batao,check_cash_runway
+bhai simulate hiring an accountant for 100000 per month right now,hire_employee_simulation
+agr me emlpoyee nikal doon to kitna profit hoga?,remove_employee_simulation
+hey bohot shukriya right now,goodbye
+total income and expense batao?,check_balance_summary
+please is mahine profit hua ya loss jaldi,check_balance_summary
+yar agar main apna kharcha 80k kam kar dun to runway kitna barhega for 12 months,what_if_expense_simulation
+can you total income and expense batao,check_balance_summary
+can you agar 50k employees nikal dun 100k salary wale to kitna faida hoga for 3 months based on my data,remove_employee_simulation
+please how does cashpulse work batao,app_navigation_help
+agar 50k lakh ka extra kharcha aa jaye to kitna farq parega,what_if_expense_simulation
+bhai statement upload nahi ho rahi please,app_upload_help
+hey how to optimize business expenses,financial_advice
+can you how can i improve my cash runway based on my data,financial_advice
+mujhe batao liquidity risk kaise kam karun please,financial_advice
+mujhe batao statement upload nahi ho rahi batao,app_upload_help
+hey hi right now,greeting
+can you prophet forecast kya kehta hai,check_forecast
+can you hey please,greeting
+mujhe batao is mahine profit hua ya loss right now,check_balance_summary
+yar agr em employe rmove kroo to for 3 months batao,remove_employee_simulation
+bhai who invented the telephone,out_of_scope
+can you meezan bank excel upload error aa raha hai batao,app_upload_help
+yar khuda hafiz please,goodbye
+can you firing one worker how much money do i save per month jaldi,remove_employee_simulation
+yar bitcoin price today batao,out_of_scope
+yar where is the reports section,report_export_help
+yar bitconi price today right now,out_of_scope
+pdf download nahi ho raha,report_export_help
+please agar main apna kharcha 40000 kam kar dun to runway kitna barhega for 6 months,what_if_expense_simulation
+yar which cost is hurting my cash flow jaldi,expense_breakdown
+yar ok bye batao,goodbye
+tell me bohot shukriya jaldi,goodbye
+can you total income and expense batao batao,check_balance_summary
+please naya banda rakhna hai 40000 lakh salary par batao nuksan hoga ya faida jaldi,hire_employee_simulation
+can you bitcoin price today,out_of_scope
+show ym financial summary jaldi,check_balance_summary
+how to optimize business expenses,financial_advice
+please if i remove an employee what will happen to my profit,remove_employee_simulation
+mujhe batao what can you do?,app_navigation_help
+please agar meri income 100000 lakh barh jaye to profit kitna hoga,what_if_expense_simulation
+simulate hiring an accountant for 1.2 lakh per month jaldi,hire_employee_simulation
+can you net monthly cash flow kitna hai batao,check_balance_summary
+tell me sing a song for me?,out_of_scope
+tell me ocr failed on scanned image based on my data,app_upload_help
+can you agle mahine kitna balance bachega please,check_forecast
+can you goodbye jaldi,goodbye
+tell me agr me aik employee add kroo to kitna loss hoga,hire_employee_simulation
+hey see you later based on my data,goodbye
+yar agar main 150k marketing par lagaun to kya hoga right now,what_if_expense_simulation
+bhai transaction edit ya delete kaise karun batao,transaction_management_help
+bhai meezan bank excel upload error aa raha hai,app_upload_help
+yar what will my balance be in 60 days jaldi,check_forecast
+tell me mera monthly revenue aur kharcha batao right now,check_balance_summary
+bhai what happens if i lay off 100000 developer earning 120k for 12 months,remove_employee_simulation
+can you where can i see all my transactions jaldi,transaction_management_help
+yar when will my balance hit zero?,check_cash_runway
+mujhe batao simulate hiring an accountant for 40000 per month based on my data,hire_employee_simulation
+please who invented the telephone,out_of_scope
+mujhe batao category wise spending report do right now,expense_breakdown
+hey where is the reports section,report_export_help
+give me tips to avoid insolvency right now,financial_advice
+tell me login ke baad kya karna hia jaldi,app_navigation_help
+hey pdf parse nahi ho rahi kya karun batao,app_upload_help
+hey help me understand lal tabs right now,app_navigation_help
+mujhe batao how does cahspulse work,app_navigation_help
+hey thank you for your help?,goodbye
+yar hire new worker at 50k per month?,hire_employee_simulation
+please liquidity risk kaise kam karun please,financial_advice
+please biggest cost driver kya hai,expense_breakdown
+breakdown of my monthly expenses jaldi,expense_breakdown
+please which cost is hurting my cash flow batao,expense_breakdown
+assalamualaikum,greeting
+tell me my runway is low what should i do batao,financial_advice
+please help me understand all tabs right now,app_navigation_help
+can you thanks based on my data,goodbye
+bhai what is the weather in lahore today,out_of_scope
+tell me transactions filter kaise karte hain based on my data,transaction_management_help
+please what if revenue drops by 40000 percent next month jaldi,what_if_expense_simulation
+bye based on my data,goodbye
+staff kam karne se cash runway kitna barhega for 6 months jaldi,remove_employee_simulation
+bhai cash khatam hone mein kitne din baqi hain based on my data,check_cash_runway
+mujhe batao reduce monthly expenses by 100000 percent simulate impact,what_if_expense_simulation
+yar what will my balance be in 60 days,check_forecast
+yar supported bansk list batao based on my data,app_upload_help
+mujhe batao add employee 200000 monthly cost check profit loss jaldi,hire_employee_simulation
+please simulate hiring an accountant for 80k per month,hire_employee_simulation
+tell me supported banks list batao jaldi,app_upload_help
+meezan bank excel upload error aa raha hai?,app_upload_help
+yar how to export transactions to csv?,transaction_management_help
+mujhe btaao good evening?,greeting
+please mera business kitne din chal sakta hai batao,check_cash_runway
+bhai what if i add a new expense of 75k for 3 months please,what_if_expense_simulation
+please how to use this web app,app_navigation_help
+ca style financial report kahan se milegi basde on my data,report_export_help
+kya main 1.2 lakh salary wala employee afford kar sakta hun for 6 months batao,hire_employee_simulation
+hey what is my daily burn rate please,check_cash_runway
+bhai hire new worker at 1.2 lakh per month?,hire_employee_simulation
+tell me sab se zyada kharcha kahan ho raha hai,expense_breakdown
+can you agr me aik employee add kroo to ktina loss hoga?,hire_employee_simulation
+cash flow behtar kaise karun batao,financial_advice
+show my top expense categories jaldi,expense_breakdown
+please burn rate kitna hai mera based on my data,check_cash_runway
+tell me tell me a joke?,out_of_scope
+can you pdf parse naih ho rahi kya karun,app_upload_help
+hey how do i add a manual transaction based on my data,transaction_management_help
+tell me agr em employe rmove rkoo to,remove_employee_simulation
+what is the weather in lahore today jaldi,out_of_scope
+please can i download my monthly report,report_export_help
+mujhe abtao cash flow behtar kaise karun batao,financial_advice
+hey i am new here explain how this platform works jaldi,app_navigation_help
+tell me transactions filter kaise karte hain please,transaction_management_help
+yar how do i upload my bank statement right now,app_upload_help
+mujhe batao hello jaldi,greeting
+hey prophet forecast kya kehta hai jaldi,check_forecast
+bhai what if revenue drops by 80k percent next month?,what_if_expense_simulation
+can you am i at liquidity risk jaldi,check_cash_runway
+can you is mahine profit hua ya loss based on my data,check_balance_summary
+mujhe batao thanks please,goodbye
+next 90 dyas liquidity prediction please,check_forecast
+can you can i download my monthly reprot,report_export_help
+mujhe batao how to stabilize monthly cash flow based on my data,financial_advice
+yar guide me through cashpulse features jaldi,app_navigation_help
+mujhe batao cash khatam hone mein kitne din baqi hain?,check_cash_runway
+tell me next 90 days liquidity prediction jaldi,check_forecast
+can you category manually change kaise karun please,transaction_management_help
+yar naya staff add karne se cash runway kitna kam hoga for 1 month,hire_employee_simulation
+agar main ek employee remove karun to kya hoga right now,remove_employee_simulation
+best financial advice for my current data right now,financial_advice
+please can i uploda hbl pdf statement please,app_upload_help
+yar overall financial health dikhao right now,check_balance_summary
+bhai write a python program for sorting right now,out_of_scope
+ok done thanks jaldi,goodbye
+hey tell me a joke right now,out_of_scope
+can you agar main 1.2 lakh par naya employee rakhun to kitna loss ya profit hoga please,hire_employee_simulation
+bhai agr me employee nikal doon to kitna profit hoga for 1 month based on my data,remove_employee_simulation
+please who is the prime minister jaldi,out_of_scope
+bhai total income and expense batao,check_balance_summary
+thank you for your help right now,goodbye
+please mujhe koi kahani sunao batao,out_of_scope
+how do i upload my bank statement?,app_upload_help
+tell me what can you do batao,app_navigation_help
+how to export transactions to csv?,transaction_management_help
+tell me allah hafiz jaldi,goodbye
+yar i am new here explain how this platform works,app_navigation_help
+mujhe batao account mein kitne paise pare hain,check_balance_summary
+mujhe batao what is my daily burn rate,check_cash_runway
+hey assalamualaikum based on my data,greeting
+bhai ehllo,greeting
+tell me is mahine profit hua ya loss batao,check_balance_summary
+yar agle mahine kitna balance bachega,check_forecast
+yar ocr failde on scanned image,app_upload_help
+mujhe batao agr em employe rmove kroo to?,remove_employee_simulation
+tell me terminate 100000 employee 1 lahk salary impact on cash flow batao,remove_employee_simulation
+please aoa,greeting
+tell me statement upload nahi ho rahi right now,app_upload_help
+can you what if i add a new expense of 40000 for 3 months please,what_if_expense_simulation
+agr em employe rmove kroo to jaldi,remove_employee_simulation
+tell me khuda hafiz please,goodbye
+can you kya main 1.2 lakh salary wala employee afford kar sakta hun please,hire_employee_simulation
+please what is my current balance batao,check_balance_summary
+mujhe batao see you later,goodbye
+recipe for chicken biryani,out_of_scope
+bitcoin price today,out_of_scope
+where can i see all my transactions,transaction_management_help
+yar thanks,goodbye
+predict my balance after 30 days,check_forecast
+what if revenue drops by 75k percent next month,what_if_expense_simulation
+yar ok done thanks based on my data,goodbye
+burn rate kitna hai mera based on my data,check_cash_runway
+tell me extra loan installment 75k add karne par kya hoga please,what_if_expense_simulation
+bhai which cost is hurting my cash flwo please,expense_breakdown
+tell me category manually change kaise karun jaldi,transaction_management_help
+utilities bill kitna aya hai please,expense_breakdown
+can you utilities bill kitna aya hai,expense_breakdown
+hey how to use this web app?,app_navigation_help
+yar reduce monthly expenses by 75k percent simulate impact jaldi,what_if_expense_simulation
+reports export karne ka tarika based on my data,report_export_help
+can you how much money do i have,check_balance_summary
+tell me salam bhai,greeting
+who is the prime minister,out_of_scope
+tell me agr em employe rmove kroo to please,remove_employee_simulation
+please breakdown of my monthly expenses based on my data,expense_breakdown
+hey test scenario adding 40000 monthly cost for 6 months jaldi,what_if_expense_simulation
+can you how to use this web app right now,app_navigation_help
+mujhe batao how to stabilize monthly cash flow batao,financial_advice
+aaj mausam kaisa hai right now,out_of_scope
+ubl statement import kaise hoti hai?,app_upload_help
+bhai simulate buying new equipment worth 40000 batao,what_if_expense_simulation
+category manually change kaise karun batao,transaction_management_help
+bhai what is my current balance jaldi,check_balance_summary
+can you dashboard kaise samjhun right now,app_navigation_help
+yar how can i improve my cash runway please,financial_advice
+please how should an sme manage burn rate right now,financial_advice
+mujhe batao am i at liquidity risk please,check_cash_runway
+can you agle 3 mahine ka cash flow kya hoga batao,check_forecast
+mujhe batao is mahine profit hua ya loss?,check_balance_summary
+mujhe batao mera monthly revenue aur kharcha batao please,check_balance_summary
+salam bhai,greeting
+bhia can i download my monthly report jaldi,report_export_help
+predict my balance after 30 days?,check_forecast
+yar what if revenue drops by 200000 percent next month,what_if_expense_simulation
+extra loan installment 75k add karne par kya hoga for 3 months please,what_if_expense_simulation
+please sab se zyada kharcha kahan ho raha hai,expense_breakdown
+please how to search a payment in ledger right now,transaction_management_help
+bhai excle report kaise generate karun,report_export_help
+yar my runway is low what should i do,financial_advice
+predict my blaance after 30 days?,check_forecast
+tell me recipe for chicken biryani jaldi,out_of_scope
+cash khatam hone mein kitne din baqi hain batao,check_cash_runway
+yar reduce monthly expenses by 50k percent simulate impact batao,what_if_expense_simulation
+please reports export karne ka tarika?,report_export_help
+please best financial advice for my current data right now,financial_advice
+give me tips to avoid insolvency?,financial_advice
+burn rate kitna hai mera,check_cash_runway
+please cash khatam hone mein kitne din baqi hain batao,check_cash_runway
+what is my daily burn rate,check_cash_runway
+can you paise bachane ki strategy batao based on my data,financial_advice
+mujhe batao agar main ek employee remove karun to kya hoga jaldi,remove_employee_simulation
+mujhe batao cash flow behtar kaise karun?,financial_advice
+what is my current balance,check_balance_summary
+when will my balance hit zero based on my data,check_cash_runway
+bhai statement upload nahi ho rahi jaldi,app_upload_help
+please where can i see all my transactions jaldi,transaction_management_help
+yar how to use this web app jaldi,app_navigation_help
+can you generate statement summary report jaldi,report_export_help
+hey ubl statement import kaise hoti hai batao,app_upload_help
+mujhe batao khuda hafiz jaldi,goodbye
+if i fire 200000 employee with 80000 salary how much will i save for 3 months,remove_employee_simulation
+prophet forecast kya kehta hai,check_forecast
+hey tell me a joke,out_of_scope
+hi,greeting
+can you actegory manually change kaise karun based on my data,transaction_management_help
+naya banda rakhna hai 200000 lakh salary par batao nuksan hoga ya faida for 2 months based on my data,hire_employee_simulation
+bhai statement upload nahi ho rahi,app_upload_help
+hey downsize team by 65000 people 90k each impact batao for 6 months right now,remove_employee_simulation
+complete guide chahiye web app ka batao,app_navigation_help
+yar thanks a lot jaldi,goodbye
+supported banks list abtao,app_upload_help
+tell me that was helpful bye,goodbye
+tell me where is the reports section,report_export_help
+hey category wise spending report do right now,expense_breakdown
+bhai allah hafiz batao,goodbye
+bhai recipe for chicken biryani right now,out_of_scope
+yar supported banks list batao batao,app_upload_help
+hey staff kam karne se cash runway kitna barhega?,remove_employee_simulation
+hey am i at liquidity risk,check_cash_runway
+tell me how many days left before cash rusn out jaldi,check_cash_runway
+what is my daily burn rate jaldi,check_cash_runway
+bhai terminate 200000 employee 1 lakh salary impact on cash flow for 1 month jaldi,remove_employee_simulation
+can you ok done thanks,goodbye
+statement upload nahi ho rahi,app_upload_help
+mujhe batao naya banda rakhna hai 80k lakh salary par batao nuksan hoga ya faida based on my data,hire_employee_simulation
+add employee 200000 monthly cost check profit loss,hire_employee_simulation
+tell me shukryia batao,goodbye
+mujhe batao how does cashpulse work,app_navigation_help
+tell me aaj mausam kaisa hai?,out_of_scope
+aoa batao,greeting
+please excel report kaise generate karun right now,report_export_help
+please how should an sme manage burn rate,financial_advice
+can you net monthly cash flow kitna hai right now,check_balance_summary
+what if i cut variable expenses by 80k percent for 3 months right now,what_if_expense_simulation
+mujhe batao staff kam karne se cash runway kitna barhega based on my data,remove_employee_simulation
+can you how do i upload my bank statement please,app_upload_help
+mujhe batao agle 3 mahine ka cash flow kya hoga,check_forecast
+mujhe batao thanks,goodbye
+please hwo much money do i have right now,check_balance_summary
+yar agar main ek employee remove karun to kya hoga,remove_employee_simulation
+employee hata dun 150k salary wala to profit kitna barhega batao,remove_employee_simulation
+bhai burn rate kitna hai mera please,check_cash_runway
+thank you for your help,goodbye
+how do i add a manual transaction batao,transaction_management_help
+remove 50k staff member at 70k salary check profit and runway batao,remove_employee_simulation
+where can i see all my transactions?,transaction_management_help
+which cost is hurting my cash flow based on my data,expense_breakdown
+please what is my current balance based on my data,check_balance_summary
+tell me extra loan installment 150k add karne par kya hoga jaldi,what_if_expense_simulation
+can you bank statement kaise upload karun please,app_upload_help
+tell me agle mahine kitna balance bachega based on my data,check_forecast
+bhai transactions table kahan hai,transaction_management_help
+bhai ca style financial report kahan se milegi batao,report_export_help
+hey agar 75k employees nikal dun 100k salary wale to kitna faida hoga for 2 months based on my data,remove_employee_simulation
+bhai pdf download nahi ho raha jaldi,report_export_help
+can i afford to hire 150k developers at 150000 each for 1 month,hire_employee_simulation
+hello assistant based on my data,greeting
+where can i see all my transactions based on my data,transaction_management_help
+tell me see you later batao,goodbye
+can you fixed aur variable costs batao please,expense_breakdown
+hey best financial advice for my current data,financial_advice
+yar cash khatam hone mein kitne din baqi hain please,check_cash_runway
+please naya banda rakhna hai 150k lakh salary par btaao nuksan hoga ya faida based on my data,hire_employee_simulation
+reports export karne ka tarika jaldi,report_export_help
+bhai mera balance kitna hai?,check_balance_summary
+hey am i at liquidity risk batao,check_cash_runway
+bhai future balance trend batao,check_forecast
+mujhe batao liquidity risk kaise kam karun based on my data,financial_advice
+hey mera balance kitna hai batao,check_balance_summary
+ubl statement import kaise hoti hai please,app_upload_help
+can you prophet forecast kya kehta hai based on my data,check_forecast
+yar who won the cricket match yesterday batao,out_of_scope
+hey my runway is low what should i do based on my data,financial_advice
+yar is mahine porfit hua ya loss,check_balance_summary
+hey what will my balance be in 60 days,check_forecast
+can you firing one worker how much money do i save per month,remove_employee_simulation
+bhai cash flow projection dikhao please,check_forecast
+please reduce monthly expenses by 1.2 lakh percent simulate impact,what_if_expense_simulation
+tell me cash khatam hone mein kitne din baqi hain?,check_cash_runway
+hey if i fire 40000 employee with 80000 salary how much will i save jaldi,remove_employee_simulation
+tell me loss se bachne ke liye kya karun,financial_advice
+how to use this web app,app_navigation_help
+tell me net monthly cash flow kitna hai jaldi,check_balance_summary
+that was helpful bye based on my data,goodbye
+naya banda rakhna hai 50k lakh salary par batao nuksan hoga ya faida for 12 months please,hire_employee_simulation
+please dashboard kaise samjhun please,app_navigation_help
+yar hi bot,greeting
+tell me how much did i spend on salary and rent right now,expense_breakdown
+mujhe batao start right now,greeting
+how to cook pasta right now,out_of_scope
+can you test scenario adding 150k monthly cost for 6 months batao,what_if_expense_simulation
+mujhe batao how to stabilize monthly cash flow,financial_advice
+can you zero balance date kya hai,check_cash_runway
+what if i cut variable xepenses by 65000 percent for 1 month,what_if_expense_simulation
+agr me aik employee add kroo to kitna loss hoga right now,hire_employee_simulation
+please where am i spending the most money?,expense_breakdown
+mujhe batao breakdown of my monthly expenses jaldi,expense_breakdown
+pdf donwload nahi ho raha right now,report_export_help
+mujhe batao good morning batao,greeting
+naya banda rakhna hai 150k lakh salary par batao nuksan hoga ya faida,hire_employee_simulation
+who is the prime minister jaldi,out_of_scope
+supported banks list batao jaldi,app_upload_help
+mujhe batao agr me employee nikal doon to kitna profit hoga for 12 months please,remove_employee_simulation
+future balance trend batao please,check_forecast
+please reduce monthly expenses by 150k percent simulate impact,what_if_expense_simulation
+agle mahine kitna balance bachega jaldi,check_forecast
+ubl statement import kaise hoti ahi,app_upload_help
+hey can i download my monthly report please,report_export_help
+prdeict my balance after 30 days batao,check_forecast
+if i hire a new employee at 80k salary what will be my profit or loss please,hire_employee_simulation
+zero balance date kya hai right now,check_cash_runway
+bhai test scenario adding 200000 monthly cost for 6 months,what_if_expense_simulation
+yar generate statement summary report?,report_export_help
+please ca style financial report kahan se milegi,report_export_help
+mujhe batao how to cook pasta based on my data,out_of_scope
+can you predict my balance after 30 days jaldi,check_forecast
+terminate 80k employee 1 lakh salary impact on cash flow,remove_employee_simulation
+please future balance trend btaao,check_forecast
+mujhe batao kya haal hai right now,greeting
+zero balance date kya hai based on my data,check_cash_runway
+bitcoin price today jaldi,out_of_scope
+pdf download nahi ho raha please,report_export_help
+mujhe app use karne mein mushkil ho rahi hai please,app_navigation_help
+agar 75k employee add karun 120000 salary par kya impact hoga for 2 months,hire_employee_simulation
+hey breakdown of my monthly expenses rihgt now,expense_breakdown
+mujhe batao agr me aik employee add kroo to kitna loss hoga,hire_employee_simulation
+hey excel repotr kaise generate karun based on my data,report_export_help
+how to optimize business expenses please,financial_advice
+yar dashboard kaise samjhun please,app_navigation_help
+yar how to use this web app based on my data,app_navigation_help
+if my rent increases by 150k what happens to runway right now,what_if_expense_simulation
+yar which cost is hurting my cash flow,expense_breakdown
+can i afford to hire 75k developers at 150000 each based on my data,hire_employee_simulation
+agle 3 mahine ka cash flow kya hoga,check_forecast
+hey hi bot,greeting
+excel report kaise generate karun right now,report_export_help
+hey how much did i spend on salary and rent please,expense_breakdown
+hello jaldi,greeting
+please future balance trend batao,check_forecast
+can you how much did i spend on salary and rent,expense_breakdown
+can you account mein kitne paise pare hain right now,check_balance_summary
+yar cash khatam hone mein kitne din baqi hain jaldi,check_cash_runway
+hey account mein kitne paise pare hain please,check_balance_summary
+can you utilities bill kitna aya hai batao,expense_breakdown
+zero balance date kya hai batao,check_cash_runway
+please agr em employe rmove kroo to for 12 months,remove_employee_simulation
+aoa,greeting
+bhai what if i add a new expense of 80k for 3 months right now,what_if_expense_simulation
+sab se zydaa kharcha kahan ho raha hai,expense_breakdown
+naya banda rakhna hai 100000 lakh salary par batao nuksan hoga ay faida,hire_employee_simulation
+will my balance grow or drop next quarter,check_forecast
+tell me mera business kitne din chal sakta hai,check_cash_runway
+please transactions filter kaise karte hain right now,transaction_management_help
+mujhe batao how many days left before cash runs out,check_cash_runway
+yar agra main ek employee remove karun to kya hoga?,remove_employee_simulation
+mujhe batao meezan bank excel upload error aa raha hai right now,app_upload_help
+can you future balance trend batao right now,check_forecast
+please how to optimize business expenses,financial_advice
+how do i upload my bank statement jaldi,app_upload_help
+bhai ok bye,goodbye
+bhai where can i see all my transactions right now,transaction_management_help
+bhai transactions table kahan hai please,transaction_management_help
+tell me hiring 65000 sales people at 70k what happens to my runway?,hire_employee_simulation
+please cash khatam hone mein kitne din baqi hain?,check_cash_runway
+tell me excel report kaise generate karun,report_export_help
+yar staff kam karne se cash runway kitna barhega,remove_employee_simulation
+can you how to stabilize monthly cash flow,financial_advice
+start,greeting
+mujhe batao transactions filter kaise karte hani batao,transaction_management_help
+mujhe batao what is my daily burn rate based on my data,check_cash_runway
+tell me what is 2 plus 2 right now,out_of_scope
+mujhe batao how to export transactions to csv right now,transaction_management_help
+tell me cash flow behtar kaise karun based on my data,financial_advice
+tell me what can you do,app_navigation_help
+bhai paise bachane ki strategy batao right now,financial_advice
+mujhe batao how to use this web app jaldi,app_navigation_help
+staff kam karne se cash runway kitna barhega for 2 months based on my data,remove_employee_simulation
+who invented the telephone?,out_of_scope
+bhai sab se zyada kharcha kahan ho raha hai right now,expense_breakdown
+please predict my balance after 30 days jaldi,check_forecast
+bhai agar main aik banda kam karun to kitni bachat hogi please,remove_employee_simulation
+yar downsize team by 200000 people 90k each impact batao for 1 month,remove_employee_simulation
+please excel report kaise generate karun?,report_export_help
+please mera balance kitna hai,check_balance_summary
+yar report kaise banayein aur asve karein,report_export_help
+can you hire new worker at 200000 per month,hire_employee_simulation
+can you will my balance grow or drop next quarter please,check_forecast
+bhai transactions filter kaise karte hain?,transaction_management_help
+kya haal hai,greeting
+mujhe batao how should an sme manage burn rate based on my data,financial_advice
+please what can you do?,app_navigation_help
+give me tips to avoid insolvency please,financial_advice
+please agar 1.2 lakh employee add karun 120000 salary par kya impact hoga?,hire_employee_simulation
+please ehy right now,greeting
+hey can i download my monthly report based on my data,report_export_help
+see you later based on my data,goodbye
+hey good afternoon,greeting
+mujhe batao help me understand all tabs based on my data,app_navigation_help
+tell me what is 2 plus 2 batao,out_of_scope
+hey what if revenue drops by 150k percent next month,what_if_expense_simulation
+tell me how does cashpulse work jaldi,app_navigation_help
+can you can i upload hbl pdf statement?,app_upload_help
+hey bohot shukirya right now,goodbye
+please assalamualaikum please,greeting
+upload button kahan hai,app_upload_help
+yar bank statement kaise upload karun,app_upload_help
+hey how should an sme manage burn rate batao,financial_advice
+survival timer kitna dikha raha hai based on my data,check_cash_runway
+reduce monthly expenses by 1.2 lakh percent simulate impact batao,what_if_expense_simulation
+total income and expense batao right now,check_balance_summary
+what if i add a new expense of 75k for 3 months absed on my data,what_if_expense_simulation
+sab se zyada kharcha kahan ho raha hai,expense_breakdown
+tell me kya main 75k salary wala employee afford kar sakta hun based on my data,hire_employee_simulation
+mujhe batao terminate 40000 employee 1 lakh salary impact on cash flow for 1 month please,remove_employee_simulation
+simulate buying new euqipment worth 1.2 lakh for 1 month based on my data,what_if_expense_simulation
+please employee hata dun 100000 salary wala to profit kitna barhega right now,remove_employee_simulation
+bhai can i afford to hire 1.2 lakh developers at 150000 each based on my data,hire_employee_simulation
+allah hafiz please,goodbye
+hey supported banks list batao batao,app_upload_help
+can you show my top expense categories batao,expense_breakdown
+agle mahine kitna balance bachega based on my data,check_forecast
+mujhe batao what can you do jaldi,app_navigation_help
+please how can i improve my cash runway based on my data,financial_advice
+mujhe batao downsize team by 80k people 90k each impact batao for 1 month batao,remove_employee_simulation
+mujhe batao agar main aik banda kam karun to kitni bachat hogi right now,remove_employee_simulation
+can you good morning jaldi,greeting
+can you aaj mausam kaisa hai,out_of_scope
+mujhe batao how do i download pdf report right now,report_export_help
+yar which cost is hurting my cash flow rihgt now,expense_breakdown
+hey salam bhai batao,greeting
+yar agar main 100000 marketing par lagaun to kya hoga based on my data,what_if_expense_simulation
+yar what is the weather in lahore today based on my data,out_of_scope
+naya staff add karne se cash runway kitna kam hoga please,hire_employee_simulation
+what is my daily burn rate please,check_cash_runway
+hi there,greeting
+bhai aaj mausam kaisa hai?,out_of_scope
+mera monthly revenue aur kharcha batao batao,check_balance_summary
+please employee hata dun 200000 salary wala to profit kitna barhega for 3 months,remove_employee_simulation
+please sab se zyada kharcha kahan ho raha hai batao,expense_breakdown
+overall financial health dikhao batao,check_balance_summary
+can you what is my daily burn rate,check_cash_runway
+please transactions filter kaise karte hain please,transaction_management_help
+tell me export report to xlsx,report_export_help
+can you hi based on my data,greeting
+tell me agar 65000 lakh ka extra kharcha aa jaye to kitna farq parega for 6 months batao,what_if_expense_simulation
+liquidity risk kaise kam karun jaldi,financial_advice
+tell me shukriya based on my data,goodbye
+yar statement upload nhai ho rahi jaldi,app_upload_help
+yar agle 3 mahine ka cash flow kya hoga right now,check_forecast
+yar can i download my monthly report?,report_export_help
+start right now,greeting
+ca style financial report kahan se milegi right now,report_export_help
+yar what can you do please,app_navigation_help
+mujhe batao kya main 75k salary wala employee afford kar sakta hun batao,hire_employee_simulation
+mujhe batao khuda hafiz based on my data,goodbye
+mujhe batao simulate hiring an accountant for 50k per month,hire_employee_simulation
+cash khatam hone mein kitne din baqi hain,check_cash_runway
+please thank you for your help?,goodbye
+bhai how to search a payment in ledger please,transaction_management_help
+mujhe batao show my financial summary based on my data,check_balance_summary
+bhai employee hata dun 40000 salary wala to profit kitna barhega please,remove_employee_simulation
+ocr failed on scanned image based on my data,app_upload_help
+please salam bhai please,greeting
+mujhe batao give me tips to avoid insolvency jaldi,financial_advice
+can you show my financial summary batao,check_balance_summary
+tell me waht can you do,app_navigation_help
+mera balance kitna hai jaldi,check_balance_summary
+bhai mera monthly revenue aur kharcha batao?,check_balance_summary
+mujhe batao hi please,greeting
+bhai naya banda rakhna hai 200000 lakh salary par batao nuksan hoga ya faida?,hire_employee_simulation
+tell me fixed aur variable costs batao please,expense_breakdown
+mujhe batao how much money do i have based on my data,check_balance_summary
+firing one worker how much money do i save per month?,remove_employee_simulation
+hey what if revenue drops by 40000 percent next month,what_if_expense_simulation
+yar my runway is low what should i do based on my data,financial_advice
+yar cash flow behtar kaise karun,financial_advice
+how to cook pasta please,out_of_scope
+please how many days left before cash runs out jaldi,check_cash_runway
+what is 2 plus 2 based on my data,out_of_scope
+please whta is the weather in lahore today?,out_of_scope
+cash flow projection dikhao batao,check_forecast
+breakdown fo my monthly expenses batao,expense_breakdown
+can you naya staff add karne se cash runway kitna kam hoga batao,hire_employee_simulation
+if i fire 100000 meployee with 80000 salary how much will i save for 6 months,remove_employee_simulation
+yar my runway is low what should i do?,financial_advice
+complete guide chahiye web app ka jaldi,app_navigation_help
+how to stabilize monthly cash flow,financial_advice
+how do i upload my bank statement,app_upload_help
+can you test scenario adding 1.2 lakh monthly ocst for 6 months,what_if_expense_simulation
+yar how to cook pasta please,out_of_scope
+tell me agle mahine kitna balance bachega please,check_forecast
+tell me supported banks list batao?,app_upload_help
+show my top expense categories please,expense_breakdown
+mujhe batao agar amin aik banda kam karun to kitni bachat hogi batao,remove_employee_simulation
+tell me shkuriya,goodbye
+fixed aur variable costs batao,expense_breakdown
+tell me dashboard kaise samjhun batao,app_navigation_help
+yar agar main 100000 marketing par lagaun to kya hoga please,what_if_expense_simulation
+thanks jaldi,goodbye
+can you aaj mausam kaisa hai based on my data,out_of_scope
+yar naya staff add karne se csah runway kitna kam hoga for 3 months right now,hire_employee_simulation
+what will my balance be in 60 days jaldi,check_forecast
+please total income and expense batao?,check_balance_summary
+please how do i download pdf report,report_export_help
+mujhe batao guide me through cashpulse features based on my data,app_navigation_help
+mujhe batao statement upload nahi ho rahi please,app_upload_help
+tell me transactions filter kaise karte hain right now,transaction_management_help
+agar 1.2 lakh employees nikal dun 100k salary wale to kitna faida hoga jaldi,remove_employee_simulation
+what can you do,app_navigation_help
+hey account mein kitne paise pare hain,check_balance_summary
+yar agr me employee nikal doon to kitna profit hoga jaldi,remove_employee_simulation
+next 90 days liquidity prdeiction,check_forecast
+please how does cashpulse work right now,app_navigation_help
+yar export report to xlsx please,report_export_help
+cash flow projection idkhao,check_forecast
+please tell me a joke?,out_of_scope
+bhai how much money do i have batao,check_balance_summary
+please if i hire a new employee at 150k salary what will be my profit or loss right now,hire_employee_simulation
+mujhe batao overall financial health dikhao,check_balance_summary
+tell me firing one worker how much money do i save per month please,remove_employee_simulation
+hey recmomend a good movie right now,out_of_scope
+if i hire a new employee at 1.2 lakh saalry what will be my profit or loss for 3 months jaldi,hire_employee_simulation
+hey salam bhai based on my data,greeting
+how does cashpulse owrk jaldi,app_navigation_help
+what if i add a new expense of 150k for 3 months batao,what_if_expense_simulation
+hey show my 90 dya forecast,check_forecast
+account mein kitne paise pare hain based on my data,check_balance_summary
+mujhe batao alfalah csv file kaise upload karun,app_upload_help
+how much money do i have,check_balance_summary
+tell me generate statement summary report right now,report_export_help
+tell me complete guide chahiye web app ka batao,app_navigation_help
+can you which cost is hurting my cash flow batao,expense_breakdown
+please how much money do i have please,check_balance_summary
+bhai am i at liquidity risk,check_cash_runway
+agar 100000 lakh ka extra kharcha aa jaye to kitna farq parega,what_if_expense_simulation
+tell me aoa based on my data,greeting
+tell me khuda hafiz,goodbye
+yar agar main apna kharcha 75k kam kar dun to runway kitna barhega jaldi,what_if_expense_simulation
+tell me if i hire a new employee at 80k salary what will be my profit or loss right now,hire_employee_simulation
+mujhe batoa loss se bachne ke liye kya karun,financial_advice
+kya main 80k salary wala employee afford kar sakta hun please,hire_employee_simulation
+can you predict my balance after 30 days,check_forecast
+mujeh batao salam batao,greeting
+yar pdf download nahi ho raha?,report_export_help
+mera business kitne din chal sakta hai jaldi,check_cash_runway
+show my 90 day forecast,check_forecast
+how to use this web app?,app_navigation_help
+tell me predict my balance after 30 days jaldi,check_forecast
+salam bhai jaldi,greeting
+tell me agr me aik employee add kroo to kitna loss hoga jaldi,hire_employee_simulation
+hey bitcoin price today jaldi,out_of_scope
+can i afford to hire 65000 developers at 150000 each for 1 month please,hire_employee_simulation
+tell me will my balance grow or drop netx quarter jaldi,check_forecast
+yar generate statemnet summary report batao,report_export_help
+tell me where can i see all my transactions batao,transaction_management_help
+agar main apna kharcha 75k kam kar dun to runway kitna barhega for 2 months,what_if_expense_simulation
+can you good morning,greeting
+mujhe btaao how to use this web app jaldi,app_navigation_help
+hey goodbye jaldi,goodbye
+bhai if i hire a new employee at 1.2 lakh salary what will be my profit or loss,hire_employee_simulation
+mujhe batao aaj mausam kaisa hai,out_of_scope
+pleaes future balance trend batao,check_forecast
+can you recipe for chicken ibryani jaldi,out_of_scope
+hey cashpulse right now,greeting
+tell me what if i add a new expense of 100000 for 3 months,what_if_expense_simulation
+ok bye,goodbye
+bhai sab se zyada kharcha khaan ho raha hai jaldi,expense_breakdown
+agar main ek employee remove karun to yka hoga for 12 months,remove_employee_simulation
+yar survival timer kitna dikha raha hai,check_cash_runway
+hey cash flow behtar kaise karun jaldi,financial_advice
+yar agar 1.2 lakh lakh ka extra kharcha aa jaye to kitna farq parega based on my data,what_if_expense_simulation
+can you how does cashpulse work jaldi,app_navigation_help
+tell me how to export transactions to csv,transaction_management_help
+yar category manually change kaise karun,transaction_management_help
+bhai shukriya right now,goodbye
+mujhe batao what is my dialy burn rate,check_cash_runway
+shukriya?,goodbye
+mujhe app use karne mein mushkil ho rahi hai based on my data,app_navigation_help
+tell me hire new worker at 1.2 lakh per month,hire_employee_simulation
+please recommend a good movie right now,out_of_scope
+mujhe batao am i at liquidity rsik,check_cash_runway
+bhai category manually change kaise karun,transaction_management_help
+tell me salam,greeting
+tell me ubl statement import kaise hoti hai please,app_upload_help
+how does cashpulse work based on my data,app_navigation_help
+can you hire new worker at 150k per month batao,hire_employee_simulation
+tell me how do i upload my bank statement,app_upload_help
+can you fixed aur variable costs batao,expense_breakdown
+can i afford to hire 75k developers at 150000 each,hire_employee_simulation
+how to search a payment in ledger,transaction_management_help
+can you survival timer kitna dikha raha hai batao,check_cash_runway
+upload button kahan hai right now,app_upload_help
+yar naya kharcha manually kaise add karun?,transaction_management_help
+recommend actions to increase liquidity based on my data,financial_advice
+agar main 1.2 lakh marketing par lagaun to kya hoga,what_if_expense_simulation
+recipe for chicken biryani based on my data,out_of_scope
+mujhe app use karne mein mushkil ho rahi hai,app_navigation_help
+mujhe abtao what is 2 plus 2?,out_of_scope
+hey net monthly cash flow kitna hai please,check_balance_summary
+survival timer kitna dikha raha hai btaao,check_cash_runway
+hire new worker at 150k per month right now,hire_employee_simulation
+yar ecxel report kaise generate karun right now,report_export_help
+how should an sme manage bunr rate,financial_advice
+hey hey cashpulse right now,greeting
+liquidity risk kaise kam karun?,financial_advice
+please naya banda rakhna hai 200000 lakh salary par batao nuksan hoga ya faida jaldi,hire_employee_simulation
+ocr failed on scanned image jaldi,app_upload_help
+please how do i download pdf report?,report_export_help
+bhai transactions filter kaise karte hain abtao,transaction_management_help
+cash flow projection dikhao?,check_forecast
+bhia exit please,goodbye
+hey alfalah csv file kaise upload karun,app_upload_help
+can you kya haal hai right now,greeting
+agar 50k lakh ka extra kharcha aa jaye to kitna farq parega?,what_if_expense_simulation
+tell me aaj mausam kaisa hai,out_of_scope
+assalaumalaikum?,greeting
+bhai what is 2 plus 2?,out_of_scope
+mujhe batao utilities bill kitna aya hai,expense_breakdown
+simulate hiring an accountant for 150k per month,hire_employee_simulation
+cash flow projection dikhao,check_forecast
+agar 200000 lakh ka extra kharcha aa jaye to kitna farq parega,what_if_expense_simulation
+can you sing a song for me,out_of_scope
+agar main ek employee remove karun to kya hoga for 6 months please,remove_employee_simulation
+hey pdf download nahi ho raha,report_export_help
+next 90 days liquidity prediction based on ym data,check_forecast
+please naya staff add karne se cash runway kitna kam hoga based on my data,hire_employee_simulation
+bhai thanks a lot,goodbye
+mujhe batao hire new worker at 80k per month jaldi,hire_employee_simulation
+bhai extra loan installment 100000 add karne par kya hoga please,what_if_expense_simulation
+agle 3 mahine ka cash flow kya hoga batao,check_forecast
+tell me i am new here explain how this platofrm works jaldi,app_navigation_help
+bhai fixed aur variable costs batao batao,expense_breakdown
+future balance trend batao batao,check_forecast
+what if i add a new expense of 200000 for 3 months batao,what_if_expense_simulation
+mujhe batao agar main apna kharcha 75k kam kar dun to runway kitna barhega?,what_if_expense_simulation
+tell me who invented the telephone,out_of_scope
+how do i upload my bank statement based on my data,app_upload_help
+tell me shukriya?,goodbye
+naya staff add karne se cash runway kitna kam hoga for 12 months batao,hire_employee_simulation
+mujhe batao what is 2 plus 2 please,out_of_scope
+can you mera business kitne din chal sakta hai batao,check_cash_runway
+can you fixed aur variable costs abtao,expense_breakdown
+i am new here explain how this platform works?,app_navigation_help
+mujhe batao can i download my monthly report based on my data,report_export_help
+can you agar main 40000 marketing par lagaun to kya hoga for 1 month,what_if_expense_simulation
+mujhe batao goodbye jaldi,goodbye
+please agle 3 mahine ka cash flow kya hoga based on my data,check_forecast
+can you bye,goodbye
+staff kam karne se cash runway kitna barhega for 2 months?,remove_employee_simulation
+please hi please,greeting
+hey dashboard kaise samjhun based on my data,app_navigation_help
+tell me thank you for your help,goodbye
+yar khuda hafiz,goodbye
+please if i fire 65000 employee with 80000 salary how much will i save for 2 months please,remove_employee_simulation
+mujhe batao generate statement summary report jaldi,report_export_help
+bhai login ke baad kya karna hai based on my data,app_navigation_help
+exit batao,goodbye
+yar complete guide chahiye web app ka please,app_navigation_help
+bhai hello assistant please,greeting
+bhai thanks a lot right now,goodbye
+mujhe batao naya kharcha manually kaise add karun please,transaction_management_help
+if i fire 200000 employee wiht 80000 salary how much will i save for 6 months right now,remove_employee_simulation
+naya staff add karne se cash runway kitna kam hoga for 6 months,hire_employee_simulation
+bhai where can i see lal my transactions,transaction_management_help
+aoa please,greeting
+hey aoa right now,greeting
+naya kharcha manually kaise add karun?,transaction_management_help
+see you later batao,goodbye
+please can i download my monthly report?,report_export_help
+mujhe batao how to optimize business expenses?,financial_advice
+mujhe batao agar 100000 lakh ka extra kharcha aa jaye to kitna farq parega for 12 months right now,what_if_expense_simulation
+tell me predict my balance after 30 days,check_forecast
+please allah hafiz right now,goodbye
+mujhe batao cash flow projection dikhao,check_forecast
+hey agr me employee nikal doon to kitna profit hoga please,remove_employee_simulation
+tell me which cost is hurting my cash flow batao,expense_breakdown
+yar liquidity risk kaise kam karun,financial_advice
+hey my runway is low what should i do,financial_advice
+pdf download nahi ho raha right now,report_export_help
+what can you do?,app_navigation_help
+tell me hkuda hafiz jaldi,goodbye
+agar 150k employees nikal dun 100k salary wale to kitna faida hoga based on my data,remove_employee_simulation
+yar how to export transactions to csv based on my data,transaction_management_help
+dashboard kaise samjhun please,app_navigation_help
+mujhe batao how do i add a manual transaction based on my data,transaction_management_help
+tell me naya staff add karne se cash runway kitna kam hoga,hire_employee_simulation
+hiring 200000 sales people at 70k what happens to my urnway for 1 month batao,hire_employee_simulation
+hey hwo do i add a manual transaction?,transaction_management_help
+please assalamualaikum jaldi,greeting
+mujhe batao naya banda rakhna hai 65000 alkh salary par batao nuksan hoga ya faida please,hire_employee_simulation
+hey upload button kahan hai,app_upload_help
+please agle mahine kitna balance bachega right now,check_forecast
+good morning,greeting
+test csenario adding 200000 monthly cost for 6 months please,what_if_expense_simulation
+please agar main apna kharcha 75k kam kar dun to runway kitna barhega right now,what_if_expense_simulation
+galat entry delete karni hai please,transaction_management_help
+that was helpful bye please,goodbye
+mujhe batao show my financial summary,check_balance_summary
+category manually change kaise karun please,transaction_management_help
+bhia shukriya,goodbye
+bhai help me understand all tabs right now,app_navigation_help
+hey my runway is low what should i do batao,financial_advice
+when will my balnace hit zero,check_cash_runway
+please agr me employee nikal doon to kitna profit hoga based on my data,remove_employee_simulation
+hey can i afford to hire 40000 developers at 150000 each jaldi,hire_employee_simulation
+bhai what if i add a new expense of 150k for 3 months?,what_if_expense_simulation
+tell me mujhe app use karne emin mushkil ho rahi hai,app_navigation_help
+will my balance grow or drop next quarter please,check_forecast
+mujhe batao test scenario adding 80k monthly cost for 6 months jaldi,what_if_expense_simulation
+yar liquidity risk kiase kam karun right now,financial_advice
+bhai show my top expense categories based on my data,expense_breakdown
+hey see you later irght now,goodbye
+where is the reports section,report_export_help
+please agar meri income 200000 lakh barh jaye to profit kitna hoga,what_if_expense_simulation
+tell me sing a song for me right now,out_of_scope
+mujhe koi kahani sunao batao,out_of_scope
+yar agar main apna kharcha 1.2 lakh kam kar dun to runway kitna barhega based on my data,what_if_expense_simulation
+mujhe batao thank you for your help,goodbye
+category wise spending report do right now,expense_breakdown
+please prophet forecast kya kehta hai,check_forecast
+tell me firing one worker how much money do i save per month based on my data,remove_employee_simulation
+reports export karne ka tarika?,report_export_help
+bhai category wise spending report do please,expense_breakdown
+hey how to search a payment in ledger please,transaction_management_help
+can you ocr failed on scanned image right now,app_upload_help
+yar how to export transactions to csv,transaction_management_help
+yar sing a song for me batao,out_of_scope
+if i fire 75k employee with 80000 salary how much will i save please,remove_employee_simulation
+can you how to search a payment in ledger jaldi,transaction_management_help
+tell me add employee 40000 monthly cost check profit loss based on my data,hire_employee_simulation
+please where am i spending the most money please,expense_breakdown
+employee hata dun 50k salary wala to profit kitna barhega for 2 months,remove_employee_simulation
+exit,goodbye
+tell me how to optimize business expenses right now,financial_advice
+tell me am i at liquidity risk based on my data,check_cash_runway
+bhai what if i cut variable expenses by 200000 percent based on my data,what_if_expense_simulation
+mujhe batao add employee 50k monthly cost check profit loss?,hire_employee_simulation
+good morning right now,greeting
+tell me next 90 days liquidity prediction based on my data,check_forecast
+yar kya haal hai,greeting
+mujhe batao what is my daily burn rate?,check_cash_runway
+tell me a joke based on my data,out_of_scope
+assalamualaikum?,greeting
+tell me naya kharcha manually kaise add karun,transaction_management_help
+export report to xlsx please,report_export_help
+how to cook pasta based on my data,out_of_scope
+show my top expense categories batao,expense_breakdown
+can you salam bhai please,greeting
+mujhe batao am i at liquidity risk based on my data,check_cash_runway
+can you test scenario adding 75k monthly cost for 6 months,what_if_expense_simulation
+test scenario adding 150k monthly cost fro 6 months,what_if_expense_simulation
+loss se bachne ke liye kya karun?,financial_advice
+simulate hiring an accountant for 75k per month,hire_employee_simulation
+mujhe batao pdf parse nahi ho rahi kya karun,app_upload_help
+how to optimize busniess expenses,financial_advice
+please who is the prime minister?,out_of_scope
+yar test scenario adding 200000 monhtly cost for 6 months jaldi,what_if_expense_simulation
+bhai add employee 75k monthly cost check profit loss batao,hire_employee_simulation
+tell me agar main 65000 marketing par lagaun to kya hoga please,what_if_expense_simulation
+recipe for chicken biryani?,out_of_scope
+naya staff add karne se cash runway kitna kam hoga jaldi,hire_employee_simulation
+hey how do i ulpoad my bank statement?,app_upload_help
+mujhe batao where is the reports section right now,report_export_help
+mujhe batao kya main 150k salary wala employee afford kar sakta hun for 6 months,hire_employee_simulation
+what is my current balance right now,check_balance_summary
+mujhe batao net monthly cash flow kitna hai?,check_balance_summary
+agr em employe rmove kroo to for 3 omnths,remove_employee_simulation
+tell me predict my balance after 30 days batao,check_forecast
+yar simulate buying new equipment worth 150k based on my data,what_if_expense_simulation
+hey naya staff add karne se cash runway kitna kam hoga,hire_employee_simulation
+please ca style financial report kahan se milegi jaldi,report_export_help
+tell me alfalah csv file kaise upload karun please,app_upload_help
+yar cash flow behtra kaise karun,financial_advice
+bhai cash khatam hone mein kitne din baqi hain right now,check_cash_runway
+can oyu hi jaldi,greeting
+good afternoon please,greeting
+bank statement kaise upload karun jaldi,app_upload_help
+transaction edit ya delete kaise karun,transaction_management_help
+bhai how do i download pdf report batao,report_export_help
+hi bot?,greeting
+can you category manually change kaise karun,transaction_management_help
+thakns?,goodbye
+export report to xlsx based on my data,report_export_help
+can you what happens if i lay off 1.2 lakh developer earning 120k based on my data,remove_employee_simulation
+how do i add a manual transaction,transaction_management_help
+good afternoon,greeting
+please cash khatam hone mein kitne din baqi hain jaldi,check_cash_runway
+mujhe batao export report to xlsx right now,report_export_help
+show my financial summary please,check_balance_summary
+tell me how do i upload my bank statement right now,app_upload_help
+tell me can i afford to hire 200000 developers at 150000 each for 6 months please,hire_employee_simulation
+can you salam bhai,greeting
+what if i add a new expense of 150k for 3 months please,what_if_expense_simulation
+tell me hey,greeting
+yar ocr failed on scanned image btaao,app_upload_help
+mujhe batao total income and expense batao,check_balance_summary
+hey that was helpful bye based on my data,goodbye
+can you shukriya right now,goodbye
+hey what is my cash runway based on my data,check_cash_runway
+can you simulate buying new equipment worth 50k for 3 months,what_if_expense_simulation
+hey naya banda rakhna hai 80k lakh salary par batao nuksan hoga ya faida,hire_employee_simulation
+can you ca style fianncial report kahan se milegi,report_export_help
+tell me show my financial summary,check_balance_summary
+agar main 65000 par naya employee rakhun to kitna loss ya profit hoga based on my data,hire_employee_simulation
+yar add employee 150k monthly cost check profit loss,hire_employee_simulation
+yar best financial advice for my current data,financial_advice
+upload button kahan hai batao,app_upload_help
+how to export transactions to csv jaldi,transaction_management_help
+mujhe batao bohot shukriya jaldi,goodbye
+can you category manually change kaise karun jaldi,transaction_management_help
+please agr em emplyoe rmove kroo to for 12 months,remove_employee_simulation
+tell me test scenario adding 65000 monthly cost for 6 months please,what_if_expense_simulation
+yar what will my balance be in 60 days?,check_forecast
+category manually change kaise karun right now,transaction_management_help
+mujhe batao recommend actions to increase liquidity jaldi,financial_advice
+bhai how to export transactions to csv batao,transaction_management_help
+bhai utilities bill kitna aya hai based on my data,expense_breakdown
+recommend a good movie,out_of_scope
+yar will my balance grow or drop next quarter,check_forecast
+bhai is mahine profit hua ya loss rgiht now,check_balance_summary
+agr em employe rmove kroo to for 12 months,remove_employee_simulation
+bhai aoa,greeting
+please agar main aik banda kam karun to kitni bachat hogi please,remove_employee_simulation
+can you assalamualaikum based on my data,greeting
+where is the reports section batao,report_export_help
+please agar 40000 employee add karun 120000 salary par kya impact hoga for 12 months,hire_employee_simulation
+yar liquidity risk kaise kam karun jaldi,financial_advice
+bye please,goodbye
+hey agar main ek employee remove karun to kya hoga?,remove_employee_simulation
+can you supported bnaks list batao,app_upload_help
+what is 2 lpus 2 please,out_of_scope
+tell me breakdown of my monthly expneses,expense_breakdown
+bhai next 90 days liquidity prediction,check_forecast
+bhai mujhe koi kahani sunao batao,out_of_scope
+mujhe batao what can you do batao,app_navigation_help
+zero balance date kya hai?,check_cash_runway
+tell me where is the reports section jaldi,report_export_help
+hey aoa jaldi,greeting
+good afternoon jaldi,greeting
+please good afternoon batao,greeting
+mujhe batao allah hafiz right now,goodbye
+utilities bill kitna aya hai batao,expense_breakdown
+bhai assalam o alaikum batao,greeting
+where can i see all my transactions jaldi,transaction_management_help
+yar good evening jadli,greeting
+hey agar main 1.2 lakh par naya employee rakhun to kitna loss ya profit hoga batao,hire_employee_simulation
+bhai agar 100000 employees nikal dun 100k salary wale to kitna faida hoga for 12 months?,remove_employee_simulation
+please bitcoin price today based on my data,out_of_scope
+if i remove an employee what will happen to my profit for 1 month right now,remove_employee_simulation
+prophet forecast yka kehta hai,check_forecast
+tell me ok done thanks based on my adta,goodbye
+hey start jaldi,greeting
+how does cashpulse work please,app_navigation_help
+bhai where is the reports section batao,report_export_help
+yar hey,greeting
+can you hey jaldi,greeting
+which cost is hurting my cash flow right now,expense_breakdown
+reduce monthly expenses by 200000 percent simulate impact,what_if_expense_simulation
+please excel report kaise generate karun,report_export_help
+galat entry delete karni hai?,transaction_management_help
+can you net monthly cash flow kitna hai jaldi,check_balance_summary
+mujhe batao what if i add a new expense of 80k for 3 months,what_if_expense_simulation
+please overall financial health dikhao batao,check_balance_summary
+tell me liuqidity risk kaise kam karun please,financial_advice
+please assalam o alaikum,greeting
+shukriya right now,goodbye
+can you future baalnce trend batao based on my data,check_forecast
+hey supported banks list btaao please,app_upload_help
+hey agr me aik employee add kroo to kitna loss hoga please,hire_employee_simulation
+yar guide me through cashpulse features,app_navigation_help
+bhai agle 3 mahine ka cash flow kya hoga right now,check_forecast
+bhai recommend a good movie based on my data,out_of_scope
+mujhe batao assalamualaikum batao,greeting
+hey naya staff add karne se cash runway kitna kam hoga for 2 months based on my data,hire_employee_simulation
+reports export krane ka tarika based on my data,report_export_help
+tell me where is the reports section batao,report_export_help
+can you agr em epmloye rmove kroo to please,remove_employee_simulation
+tell me agr em employe rmove kroo to,remove_employee_simulation
+bhai assalamualaikum batao,greeting
+yar can i upload hbl pdf statement?,app_upload_help
+hi right now,greeting
+please how to search a payment in ledger jaldi,transaction_management_help
+can you staff kam karne se cash runway kitna barhega based on my data,remove_employee_simulation
+bhai agar main aik banda kam karun to kitni bachat hogi for 12 months,remove_employee_simulation
+can you mera business kitne din chal sakta hai jaldi,check_cash_runway
+mujhe batao guide me through cashpulse features?,app_navigation_help
+predict my balance after 30 days please,check_forecast
+bhai liquidity risk kaise kam karun?,financial_advice
+how can i improve my cash runway,financial_advice
+hey how to stabilize monthly cash flow jaldi,financial_advice
+where is the reports section jaldi,report_export_help
+hey mera monthly revenue aur kharcha batao based on my data,check_balance_summary
+statement upload nahi ho rahi right now,app_upload_help
+bhai khuda hafiz jaldi,goodbye
+agar main 150k marketing par lagaun to kya hoga for 3 months batao,what_if_expense_simulation
+mujhe batao goodbye?,goodbye
+yar predict my balance after 30 days,check_forecast
+naya staff add karne se cash runway kitna kam hoga,hire_employee_simulation
+yar hello based on my data,greeting
+yar how do i upload my bank statement,app_upload_help
+can you how do i download pdf report,report_export_help
+please thank you for your help right now,goodbye
+can you agar meri income 1.2 lakh lakh barh jaye to profit kitna hoga jaldi,what_if_expense_simulation
+where am i spending the most money based on my data,expense_breakdown
+hey recommend a good movie please,out_of_scope
+please salam based on my data,greeting
+please best financial advice for my current data,financial_advice
+yar aoa,greeting
+tell me what if revenue drops by 75k percent next month jaldi,what_if_expense_simulation
+mujhe batao loss se bachne ke liye kya karun,financial_advice
+hey alfalah csv file kaise upload karun jaldi,app_upload_help
+yar utilities bill kitna aya hai,expense_breakdown
+tell me where is the reports section right now,report_export_help
+best financial advice for my current data?,financial_advice
+hey give me tips to avoid insolvency please,financial_advice
+hey please,greeting
+tell me who invented the telephone right now,out_of_scope
+show my financial summary batao,check_balance_summary
+net monthly cash flow kitna hai?,check_balance_summary
+can you firing one worker how much money do i save per month based on my data,remove_employee_simulation
+bhai good afternoon?,greeting
+mujhe batao utilities bill kitna aya hai please,expense_breakdown
+remove 100000 staff member at 70k salary check profit and runway based on my data,remove_employee_simulation
+hey ca style finnacial report kahan se milegi,report_export_help
+hey what if i cut variable expenses by 40000 percent for 1 month,what_if_expense_simulation
+yar if my rent increases by 200000 what happens to runway for 1 month please,what_if_expense_simulation
+can you how much money do i have based on my data,check_balance_summary
+hey show my top expense categories based on my data,expense_breakdown
+hey ca style financial report kahan se milegi,report_export_help
+kya main 1.2 lakh salary wala employee afford kar sakta hun,hire_employee_simulation
+yar agr em employe rmove kroo to for 12 months right now,remove_employee_simulation
+mujhe batao agr me employee nikal doon to kitna profit hoga based on my data,remove_employee_simulation
+can you how to export transactions to csv?,transaction_management_help
+can you guide me through cashpulse features right now,app_navigation_help
+yar ubl statement import kaise hoti hai right now,app_upload_help
+alfalah csv file kaise upload karun please,app_upload_help
+mujhe batao agr me employee nikal doon to kitna profit hoga jaldi,remove_employee_simulation
+can you test scenario adding 200000 monthly cost for 6 months please,what_if_expense_simulation
+please kya haal hai,greeting
+bhai if i hire a new employee at 65000 salary what will be my profit or loss for 12 months,hire_employee_simulation
+tell me sing a song for me,out_of_scope
+can i download my monthly report,report_export_help
+can you agr em employe rmove kroo to,remove_employee_simulation
+bhai login ke baad kya krana hai,app_navigation_help
+what is my cash runway?,check_cash_runway
+please good morning right now,greeting
+can you agle 3 mahine ka cash flow kya hoga jaldi,check_forecast
+dashboard kaise samjhun based on my data,app_navigation_help
+agar 65000 lakh ka extra kharcha aa jaye to kitna farq parega based on my data,what_if_expense_simulation
+mujhe batao mera business kitne din chal sakta hai please,check_cash_runway
+can you see you later please,goodbye
+mujhe batao hi bot?,greeting
+can you am i in profit or loss this month?,check_balance_summary
+tell me meezan bank excel upload error aa raha hai,app_upload_help
+tell me if my rent increases by 1.2 lakh what happens to runway jaldi,what_if_expense_simulation
+tell me am i at liquidity risk,check_cash_runway
+please who won the cricket match yesterday please,out_of_scope
+hey how to cook pasta based on my data,out_of_scope
+please zero balance date kya hai based on my data,check_cash_runway
+hey how many days left before cash runs uot,check_cash_runway
+how should an sme manage burn rate right now,financial_advice
+mujhe batao agar main ek employee remove karun to kya hoga?,remove_employee_simulation
+mujhe batao hello assistant,greeting
+statement upload nahi ho rahi?,app_upload_help
+yar pdf download nahi ho raha,report_export_help
+allah hafiz,goodbye
+i am new here explain how this platform works right now,app_navigation_help
+bhai agar main 40000 par naya employee rakhun to kitna loss ya profit hoga,hire_employee_simulation
+please bank statement kaise upload karun,app_upload_help
+hey simulate buying new equipment worth 100000 right now,what_if_expense_simulation
+yar how to cook pasta batao,out_of_scope
+please show my top expense categories based on my data,expense_breakdown
+hey cmoplete guide chahiye web app ka?,app_navigation_help
+tell me guide me through cashpulse features,app_navigation_help
+yar export report to xlsx jaldi,report_export_help
+bhai downsize team by 75k people 90k each impact batao for 6 months right now,remove_employee_simulation
+hey pdf parse nahi ho rhai kya karun,app_upload_help
+hire new worker at 100000 per month based on my data,hire_employee_simulation
+paise abchane ki strategy batao?,financial_advice
+tell me am i at liquidity risk?,check_cash_runway
+please am i at liquidity risk?,check_cash_runway
+yar help me understand all tabs jaldi,app_navigation_help
+mujhe batao where can i see all my transactions batao,transaction_management_help
+bhai simulate hiring an accountant for 1.2 lakh per month based on my data,hire_employee_simulation
+hey how do i download pdf report batao,report_export_help
+yar aoa?,greeting
+yar complete guide chahiye web app ka based on my data,app_navigation_help
+can you excel report kaise generate karun batao,report_export_help
+tell me transactions table kahan hai please,transaction_management_help
+bhai how many days left before cash runs out,check_cash_runway
+mujhe batao agle amhine kitna balance bachega,check_forecast
+where is the reports section right now,report_export_help
+please remove 80k staff member ta 70k salary check profit and runway based on my data,remove_employee_simulation
+agar main 75k marketing par lagaun to kya hoga for 12 months based on my data,what_if_expense_simulation
+mujhe batao recipe for chicken biryani?,out_of_scope
+hey predict my balacne after 30 days,check_forecast
+please survival timer kitna dikha raha hai,check_cash_runway
+hey net monthly cash flow kitna hai right now,check_balance_summary
+bhai ubl statement import kaise hoti hai,app_upload_help
+can you can i download my monthly report,report_export_help
+yar will my balance grow or drop next quarter?,check_forecast
+please how to stabilize monthly cash flow,financial_advice
+can i upload hbl pdf statement right now,app_upload_help
+yar mera monthly revenue aur kharcha batao right now,check_balance_summary
+yar how do i download pdf report?,report_export_help
+please can i download my monthly erport,report_export_help
+bhai show my 90 dya forecast,check_forecast
+hey am i in profit or loss this month?,check_balance_summary
+mujhe batao am i in profit or loss this month,check_balance_summary
+can you ubl statement import kaise hoti hai based on my data,app_upload_help
+hey excel report kaise generate karun,report_export_help
+write a python program for sorting please,out_of_scope
+loss se bachne ke liye kya karun jaldi,financial_advice
+can you agle mahine kitna balance bachega jaldi,check_forecast
+yar how much did i spend on salary and rent batao,expense_breakdown
+remove 80k staff member at 70k salary check profit and runway,remove_employee_simulation
+please give me tips to avoid insolvency,financial_advice
+please where am i psending the most money,expense_breakdown
+tell me will my balance grow or drop next quarter based on my data,check_forecast
+mujhe batao what if i cut variable expenses by 50k percent for 1 month,what_if_expense_simulation
+plesae reduce monthly expenses by 50k percent simulate impact?,what_if_expense_simulation
+prophet forecast kya kehta ahi?,check_forecast
+yar fixed aur variable costs batao based on my data,expense_breakdown
+mujhe batao where am i spending the most money,expense_breakdown
+mujhe batao what if i add a new expense of 200000 for 3 months batao,what_if_expense_simulation
+whne will my balance hit zero,check_cash_runway
+can you hire new worker at 200000 per month right now,hire_employee_simulation
+when will my balance hit zero,check_cash_runway
+tell me a joke,out_of_scope
+mujhe abtao cash flow behtar kaise karun?,financial_advice
+yar mera business kitne din chal sakta hia batao,check_cash_runway
+mujhe batao complete guide chahiye web app ka rgiht now,app_navigation_help
+can you hi?,greeting
+survival timer kitna dkiha raha hai,check_cash_runway
+i am new here explain how this platform works,app_navigation_help
+staff kam karne se cash runway kitna barhega batao,remove_employee_simulation
+bhai terminate 65000 employee 1 lakh salary impact on cash flow for 2 months,remove_employee_simulation
+please report kaise banayein aur save karein,report_export_help
+can you how to optimize business expenses,financial_advice
+hey aaj mausam kaisa hai,out_of_scope
+hi batao,greeting
+can you kya haal hai,greeting
+am i at liquidity risk jaldi,check_cash_runway
+bhai guide me through cashpulse features,app_navigation_help
+can you how does cashpulse work based on my data,app_navigation_help
+hey complete guide chahiye web app ka,app_navigation_help
+tell me will my balance grow or drop next quarter right now,check_forecast
+hey if my rent increases by 75k what happens to runway for 3 months based on my data,what_if_expense_simulation
+yar show my top exepnse categories,expense_breakdown
+hey mera ubsiness kitne din chal sakta hai,check_cash_runway
+mujhe batao naya kharcha manually kaise add karun,transaction_management_help
+what is the weather in lahore today right now,out_of_scope
+mujhe batao statement upload nahi ho rahi jaldi,app_upload_help
+tell me can i upload hbl pdf statement?,app_upload_help
+mera balance kitna hai please,check_balance_summary
+can you next 90 days liquidity prediction,check_forecast
+please dashboard kaise samjhun based on my data,app_navigation_help
+can you help me understand all tabs,app_navigation_help
+bhai recipe for chicken biryani,out_of_scope
+tell me alfalah csv file kaise upload karun,app_upload_help
+please if i hire a new employee at 1.2 lakh salary what will be my profit or loss,hire_employee_simulation
+please agar main 100000 marketing par lagaun to kya hoga for 1 month please,what_if_expense_simulation
+bhai my runway is low what should i do batao,financial_advice
+yar what if i add a new expense of 1.2 lakh for 3 months,what_if_expense_simulation
+bhai who won the cricket match yesterday,out_of_scope
+transactions filter kaise karet hain?,transaction_management_help
+can you tahnks a lot please,goodbye
+can you how much did i spend on salary and rent batao,expense_breakdown
+yar burn rate kitna hai mera jaldi,check_cash_runway
+tell me hey cashpulse jaldi,greeting
+yar category wise spending report do?,expense_breakdown
+tell me a joke batao,out_of_scope
+export report to xlsx,report_export_help
+hey assalamualaikum,greeting
+assalam o alaikum based on my data,greeting
+tell me mera business kitne din hcal sakta hai jaldi,check_cash_runway
+bhai how does cashpulse work?,app_navigation_help
+simulate buying new equipment worth 80k based on my dtaa,what_if_expense_simulation
+tell me what if i cut variable expenses by 150k percent,what_if_expense_simulation
+how can i improve my cash runway right now,financial_advice
+mujhe batao recommend a good movie batao,out_of_scope
+is mahine profit hua ya loss,check_balance_summary
+if i fire 100000 employee with 80000 salary how much will i save,remove_employee_simulation
+yar how many days left before cash runs out,check_cash_runway
+hey agle 3 mahine ka cash flow kya hoga,check_forecast
+yar reduce monthly expenses by 150k percent simulate impact jaldi,what_if_expense_simulation
+bhai agle 3 mahine ka cash flow kya hoga jaldi,check_forecast
+can you transactions filter kaise karte hain please,transaction_management_help
+yar kya main 80k salary wala employee afford kar sakta hun,hire_employee_simulation
+can you how do i upload my bank statement based on my data,app_upload_help
+agar meri income 1.2 lakh lakh barh jaye to profit kitna hoga for 6 months batao,what_if_expense_simulation
+employee hata dun 150k salary wala to profit kitna barhega for 2 months right now,remove_employee_simulation
+yar future balance trend batao,check_forecast
+where am i spending the most money,expense_breakdown
+please agr me aik employee add kroo to kitna loss hoga?,hire_employee_simulation
+hey statement upload nahi ho rahi batao,app_upload_help
+can you give me tips to avoid insolvency,financial_advice
+please mera business kitne din chal sakta hai based on my data,check_cash_runway
+hello assistant please,greeting
+can you fixed aur variable costs btaao,expense_breakdown
+mujeh batao what is my daily burn rate batao,check_cash_runway
+hey agar meri income 75k lakh barh jaye to profit kitna hoga batao,what_if_expense_simulation
+reports export karne ka tarika,report_export_help
+bhai login ke baad kya karna hai right now,app_navigation_help
+next 90 days liquidity prediction jaldi,check_forecast
+yar good morning?,greeting
+bhai what if i add a new expense of 50k for 3 months please,what_if_expense_simulation
+hire new worker at 100000 per month jaldi,hire_employee_simulation
+mujhe batao what is my daily burn rate jaldi,check_cash_runway
+breakdown of ym monthly expenses jaldi,expense_breakdown
+tell me burn rate kitna hai mera based on my data,check_cash_runway
+hey what is my cash runway batao,check_cash_runway
+hey mujhe app use karne mein mushkil ho rahi hai,app_navigation_help
+pdf parse nahi ho rahi kya karun?,app_upload_help
+tell me how does cashpulse work please,app_navigation_help
+can you what is my current balance jaldi,check_balance_summary
+hey show my financial summray,check_balance_summary
+bhai where can i see all my transactions absed on my data,transaction_management_help
+tell me report kaise banayein aur save karein,report_export_help
+export report to xlsx right now,report_export_help
+yar agar 80k employees nikal dun 100k salary wale to kitna faida hoga jaldi,remove_employee_simulation
+hey thank you for your help right now,goodbye
+where is the reports section based on my data,report_export_help
+yar who is the prime minister jaldi,out_of_scope
+mujhe batao am i at liquidity risk batao,check_cash_runway
+tell me when will my balance hit zreo batao,check_cash_runway
+agar main apna kharcha 100000 kam kar dun to runway kitna barhega please,what_if_expense_simulation
+bhai survival timer kitna dikha raha hai based on my data,check_cash_runway
+please best financial advice for my current data based on my dtaa,financial_advice
+yar guide me through cashpulse feautres,app_navigation_help
+please when will my balance hit zero,check_cash_runway
+please net monthly cash flow kitna hai,check_balance_summary
+yar naya banda rakhna hai 150k lakh salary par batao nuksan hoga ya faida,hire_employee_simulation
+yar hello assistant jaldi,greeting
+overall financial health dikhao,check_balance_summary
+bhai how to search a payment in ledger right now,transaction_management_help
+mujhe batao am i at liquidity risk,check_cash_runway
+mera business kitne din chal sakta hai,check_cash_runway
+yar category wise spending report do batao,expense_breakdown
+can you sab se zyada kharcha kahan ho raha hai jaldi,expense_breakdown
+bhai how much idd i spend on salary and rent?,expense_breakdown
+yar dashboard kaise samjhun jaldi,app_navigation_help
+bhai how does cashpulse work please,app_navigation_help
+can you what is my current balance,check_balance_summary
+please test scenario adding 150k monthly cost for 6 months,what_if_expense_simulation
+bhai what if i cut variable expenses by 50k percent for 6 months right now,what_if_expense_simulation
+extra loan installment 1.2 lakh add karne par kya hoga for 3 months,what_if_expense_simulation
+complete guide chahiye web app ka please,app_navigation_help
+mujhe batao good morning,greeting
+please how to cook pasta,out_of_scope
+recommend actions to increase liquidity please,financial_advice
+mujhe batao i am new here explain how this platform works jaldi,app_navigation_help
+tell me where am i spending the most money based on my data,expense_breakdown
+yar future balance trend batao please,check_forecast
+mujhe batao report kaise banayein aur save karein please,report_export_help
+yar report kaise banayein aur save karein right now,report_export_help
+can you write a python program for sorting batao,out_of_scope
+statement upload nahi ho rahi based on my data,app_upload_help
+yar that was helpful bye jaldi,goodbye
+good morning batao,greeting
+downsize team by 100000 people 90k each impact batao,remove_employee_simulation
+yar burn rate kitna hai mera,check_cash_runway
+hey can i upload hbl pdf statement?,app_upload_help
+pdf parse nahi ho rahi kya karun batao,app_upload_help
+agar main 40000 marketing par lagaun to kya hoga?,what_if_expense_simulation
+shukriya based on my data,goodbye
+tell me overall financial health dikhao batao,check_balance_summary
+paise bachane ki strategy batao right now,financial_advice
+can you alfalah csv file kaise upload karun,app_upload_help
+what will my balance be in 60 days right now,check_forecast
+if my rent increases by 100000 what happens to runway please,what_if_expense_simulation
+can you if i remove an employee what will happen to my profit for 6 months,remove_employee_simulation
+yar how to search a payment in ledger,transaction_management_help
+yar kya haal hai jaldi,greeting
+hey if i fire 200000 employee with 80000 salary how much will i save,remove_employee_simulation
+future balance trend batao,check_forecast
+yar if i fire 200000 employee with 80000 salary how much will i save,remove_employee_simulation
+hey giude me through cashpulse features please,app_navigation_help
+guide me through cashpulse features jaldi,app_navigation_help
+allah hafiz based on my data,goodbye
+hey ok bye?,goodbye
+mujhe batao show my top expense categories batao,expense_breakdown
+can you kya main 150k salary wala employee afford kar sakta hun please,hire_employee_simulation
+can you agle 3 mahine ka cash flow kya hoga,check_forecast
+agr me employee nikal doon to kitna profit hoga please,remove_employee_simulation
+please kya haal hai jaldi,greeting
+how to stabilize monthly cash flow batao,financial_advice
+mujhe batao how many days left before cash runs out right now,check_cash_runway
+mujhe batao how do i download pdf report based on my data,report_export_help
+simulate buying new equipment worth 65000,what_if_expense_simulation
+yar aaj mausam kaias hai,out_of_scope
+mujhe batao what if i cut variable expenses by 150k percent,what_if_expense_simulation
+agar main 65000 marketing par lagaun to kya hoga for 6 months,what_if_expense_simulation
+please how much money do i have right now,check_balance_summary
+hey show my top expense categories?,expense_breakdown
+bhai extra loan installment 80k add karne par kya hoga,what_if_expense_simulation
+when will my balance hit zero right now,check_cash_runway
+mujhe batao if i hire a new employee at 100000 salary what will be my profit or loss batao,hire_employee_simulation
+can i download my monthly report jaldi,report_export_help
+tell me allah hafiz please,goodbye
+dashboard kaise samjhun jaldi,app_navigation_help
+ubl statement import kaise hoti hai right now,app_upload_help
+what happens if i lay off 65000 developer earning 120k based on my data,remove_employee_simulation
+bhai reports export karne ka tarika batao,report_export_help
+please export report to xlsx,report_export_help
+upload button kahan hai please,app_upload_help
+tell me sab se zyada kharcha kahan ho raha hai batao,expense_breakdown
+simulate hiring an accountant for 150k per month based on my data,hire_employee_simulation
+hey login ke baad kya karna hai based on my data,app_navigation_help
+bhai how to search a payment in ledger based on my data,transaction_management_help
+please salam,greeting
+tell me alfalah csv file kaise upload karun?,app_upload_help
+bhai agar 200000 employee add karun 120000 salary par kya impact hoga for 6 months,hire_employee_simulation
+who invented the telephone right now,out_of_scope
+start based on my data,greeting
+can you report kaise banayein aur save karein based on my data,report_export_help
+add employee 200000 monthly cost check profit loss jaldi,hire_employee_simulation
+yar hey cashpulse?,greeting
+can you exit,goodbye
+is mahine profit hua ya loss please,check_balance_summary
+how many days left before cash runs out please,check_cash_runway
+tell me utilities bill kitna aya hai?,expense_breakdown
+mujhe batao recommend actions to increase liquidity,financial_advice
+how can i improve my cahs runway based on my data,financial_advice
+yar give me tips to avoid insolvency,financial_advice
+which cost is hurting my cash flow,expense_breakdown
+hey agar main apna kharcha 75k kam kar dun to runway kitna barhega for 1 month,what_if_expense_simulation
+bhai if i hire a new employee at 100000 salary what will be my profit or loss,hire_employee_simulation
+help me understand all tabs please,app_navigation_help
+mujhe batao dashboard kaise samjhun based on my data,app_navigation_help
+mujhe batao statement upload nahi ho rahi?,app_upload_help
+mujhe batao agar main ek employee remove karun to kya hoga for 12 months?,remove_employee_simulation
+bhai ok bye jaldi,goodbye
+hey galat entry delete karni hai please,transaction_management_help
+bhai agle mahine kitna balance bachega,check_forecast
+can you overall financial health dikhao based on my data,check_balance_summary
+mujhe batao who invented the telephone,out_of_scope
+agr em employe rmove kroo to,remove_employee_simulation
+please downsize team by 200000 people 90k each impact batao please,remove_employee_simulation
+can you what if i add a new expense of 65000 for 3 months based on my data,what_if_expense_simulation
+upload button kahan hai based on my data,app_upload_help
+who is the prime minister based on my data,out_of_scope
+hey will my balance grow or drop next quarter batao,check_forecast
+yar agar main 40000 par naya employee rakhun to kitna loss ya profit hoga please,hire_employee_simulation
+transaction edit ya delete kaise karun plesae,transaction_management_help
+tell me what is my daily burn raet batao,check_cash_runway
+can you my runway is low what should i do jaldi,financial_advice
+bhai complete gudie chahiye web app ka,app_navigation_help
+hey if i hire a new employee at 80k salary what will be my profit or loss for 1 month?,hire_employee_simulation
+please what is my current balance please,check_balance_summary
+hey what is my current balance?,check_balance_summary
+please how can i improve my cash runway,financial_advice
+please total income and expense batao please,check_balance_summary
+mujhe batao if i hire a new employee at 80k salary what will be my profit or loss for 6 months batao,hire_employee_simulation
+hey assalamualaikum?,greeting
+how to export transactions to csv please,transaction_management_help
+hey sab se zyada kharcha kahan ho raha hai,expense_breakdown
+can you where is the reports section batao,report_export_help
+can you survival timer kitna dikha raha hai?,check_cash_runway
+mujhe batao i am new here explain how this platform works,app_navigation_help
+please which file formats are supported batao,app_upload_help
+tell me how to search a paymetn in ledger,transaction_management_help
+can you am i at liquidity risk,check_cash_runway
+zero balance date kya hai,check_cash_runway
+tell me transaction edit ya delete kaise karun?,transaction_management_help
+how to search a payment in ledger based on my data,transaction_management_help
+can you what if i cut variable expenses by 1.2 lakh percent batao,what_if_expense_simulation
+can i afford to hire 40000 developers at 150000 each,hire_employee_simulation
+yar is mahine profit hua ya loss?,check_balance_summary
+mujhe batao agar main ek employee remove karun to kya hoga based on my data,remove_employee_simulation
+mujhe batao what is my cash runway,check_cash_runway
+hey write a python program for sorting,out_of_scope
+bhai assalamualaikum based on my data,greeting
+hey reports export karne ka tarika,report_export_help
+best financial advice for my current data,financial_advice
+what if revenue drops by 40000 percent next month jaldi,what_if_expense_simulation
+mera balance kitna hai?,check_balance_summary
+bhai agar main ek employee remove karun to kya hoga for 1 month,remove_employee_simulation
+what can you do jaldi,app_navigation_help
+mujhe batao kya haal hai jaldi,greeting
+can you report kaise banayein aur save karein,report_export_help
+can you loss se bachne ke liye kya karun,financial_advice
+loss se bachne ke liye kya karun based on my data,financial_advice
+can you recipe for chicken biryani batao,out_of_scope
+yar how do i add a manual transaction,transaction_management_help
+bhai bank statement kaise upload karun,app_upload_help
+bhai khuda hafiz right now,goodbye
+bhai hey cashpulse based on my data,greeting
+tell me am i in profit or loss this month jaldi,check_balance_summary
+i am new here explain how this platform works based on my data,app_navigation_help
+please how do i download pdf report please,report_export_help
+bhai mera business kitne din chal sakta hai based on my data,check_cash_runway
+survival timer kitna dikha raha hai right now,check_cash_runway
+mujhe batao assalamualaikum based on my data,greeting
+tell me can i afford to hire 80k developers at 150000 each for 1 month,hire_employee_simulation
+tell me overall financial health dikhao jaldi,check_balance_summary
+guide me through cashpulse features batao,app_navigation_help
+yar ca style financial report kahan se milegi,report_export_help
+tell me hire new worker at 1.2 lakh per month batao,hire_employee_simulation
+yar what is my cash runway based on my data,check_cash_runway
+mujhe batao category manually change kaise karun,transaction_management_help
+tell me hi there jadli,greeting
+can you dashboard kaise samjhun,app_navigation_help
+hey reduce monthly expenses by 40000 percent simulate impact?,what_if_expense_simulation
+mujhe batao treminate 75k employee 1 lakh salary impact on cash flow,remove_employee_simulation
+complete guide chahiye web app ka based on my data,app_navigation_help
+what is my cash runway based on my data,check_cash_runway
+survival timer kitna dikha raha hia please,check_cash_runway
+can you agr me employee nikal dono to kitna profit hoga for 2 months jaldi,remove_employee_simulation
+hey mera monthly revenue aur kharcha batao right now,check_balance_summary
+how do i uplaod my bank statement jaldi,app_upload_help
+bhai hi bot batao,greeting
+hey generate statement summary report,report_export_help
+hey assalam o alaikum jaldi,greeting
+mujhe batao who won the cricket match yesterday,out_of_scope
+mujhe batao how do i add a manual transaction,transaction_management_help
+tell me how does cashpulse work,app_navigation_help
+can you what happens if i lay off 150k developer earning 120k based on my data,remove_employee_simulation
+mujhe batao firing one worker how much money do i save per month,remove_employee_simulation
+where can i see all my transactions batao,transaction_management_help
+please naya staff add karne se cash runway kitna kam hoga for 2 months please,hire_employee_simulation
+please bitcoin price today please,out_of_scope
+mujhe batao exit based on my data,goodbye
+mujhe batao reports export karne ka tarika batao,report_export_help
+please agle mahine iktna balance bachega,check_forecast
+godo evening jaldi,greeting
+if i hire a new employee at 150k salary what will be my prfoit or loss,hire_employee_simulation
+how to export transactions to csv,transaction_management_help
+please what is the weather in lahore today?,out_of_scope
+can you what will my balance be in 60 adys,check_forecast
+naya kharcha manually kaise add karun batao,transaction_management_help
+if i hire a new employee at 100000 salary what will be my profit or loss for 3 months?,hire_employee_simulation
+can you if i remove an employee what will happen to my prfoit,remove_employee_simulation
+mujhe batao extra loan installment 40000 add karne par kya hoga,what_if_expense_simulation
+tell me hi there,greeting
+hey recommend a good movie,out_of_scope
+tell me test scenario adding 1.2 lakh monthly cost for 6 months?,what_if_expense_simulation
+is mahine profit hua ya loss jaldi,check_balance_summary
+tell me goodbye,goodbye
+can you what is my cash runway,check_cash_runway
+am i in profit or loss this month batao,check_balance_summary
+ca style financial report kahan se milegi?,report_export_help
+please transaction edit ya delete kaise karun please,transaction_management_help
+mujhe batao thanks a lot,goodbye
+can you ok bye right now,goodbye
+yar net monthly cash flow kitna hai,check_balance_summary
+tell me recipe for chicken biryani based on my data,out_of_scope
+tell me mujhe koi kahani sunao right now,out_of_scope
+net monthly cash flow kitna hai jaldi,check_balance_summary
+can you burn rate kitna hai mera,check_cash_runway
+can you aoa,greeting
+recipe for chicken biryani right now,out_of_scope
+can you transaction edit ya delete kaise karun based on my data,transaction_management_help
+yar excel report kaise generate karun,report_export_help
+tell me how to optimize business expenses,financial_advice
+yar how should an sme manage burn rate,financial_advice
+bhai how much did i spend on salary and rent?,expense_breakdown
+login ke baad kya karna hai?,app_navigation_help
+mujhe batao how do i download pdf report?,report_export_help
+please shukriya right now,goodbye
+simulate buying new equipment worth 150k jaldi,what_if_expense_simulation
+yar employee hata dun 150k salary wala to profit kitna barhega,remove_employee_simulation
+aaj mausam kaisa hai based on my data,out_of_scope
+please agar main 75k marketing par lagaun to kya hoga for 6 months,what_if_expense_simulation
+tell me kya main 200000 salary wala employee afford kar sakta hun,hire_employee_simulation
+please what is my current balance,check_balance_summary
+tell me statement upload nahi ho rahi,app_upload_help
+can you complete guide chahiye web app ka based on my data,app_navigation_help
+can you recommend a good movie please,out_of_scope
+please transaction edit ya delete kaise karun jaldi,transaction_management_help
+tell me my runway is low what should i do,financial_advice
+am i at liquidity risk,check_cash_runway
+tell me what is my daily burn rate,check_cash_runway
+hey next 90 days liquidity prediction please,check_forecast
+hey how can i improve my cash runway please,financial_advice
+please category wise spending report do,expense_breakdown
+hey recommend a good movie?,out_of_scope
+cash flow projection dikhao jaldi,check_forecast
+can you who is the prime minister based on my data,out_of_scope
+naya banda rakhna hai 50k lakh salary par batao nuksan hoga ya faida jaldi,hire_employee_simulation
+good eveinng?,greeting
+can you add employee 80k monthly cost check profit loss,hire_employee_simulation
+guide me through cashpulse features?,app_navigation_help
+hey write a python program for sorting?,out_of_scope
+mujhe batao what can you do,app_navigation_help
+remove 1.2 lakh staff member at 70k salary check profit and runway,remove_employee_simulation
+bhai agr em employe rmove kroo to right now,remove_employee_simulation
+hey best financial advice for my current data?,financial_advice
+assalam o alaikum please,greeting
+can you bitcoin price today batao,out_of_scope
+yar allah hafiz,goodbye
+salam,greeting
+category wise spending report do,expense_breakdown
+bhai sab se zyada kharcha kahan ho raha hai batao,expense_breakdown
+can you arg me aik employee add kroo to kitna loss hoga for 12 months,hire_employee_simulation
+please how to export transactions to csv based on my data,transaction_management_help
+can you transaction edit ya delete kaise karnu please,transaction_management_help
+mujhe batao naya banda rakhna hai 1.2 lakh lakh salary par batao nkusan hoga ya faida for 1 month,hire_employee_simulation
+what if i cut variable expenses by 100000 percent right now,what_if_expense_simulation
+tell me how should an sme manage burn rate please,financial_advice
+yar statement upload nahi ho rahi,app_upload_help
+hey how many days left before cash runs out batao,check_cash_runway
+naya staff add karne se cash urnway kitna kam hoga for 3 months,hire_employee_simulation
+can you test scenario adding 150k monthly cots for 6 months?,what_if_expense_simulation
+muhje koi kahani sunao based on my data,out_of_scope
+bhai statement upload nahi ho rahi batao,app_upload_help
+agle mahine kitna balance bachega?,check_forecast
+bhai what if i cut variable expenses by 200000 percent?,what_if_expense_simulation
+bhai mujhe app use karne mein mushkil ho rahi hai,app_navigation_help
+can you bitcoin price today right now,out_of_scope
+tell me transactions table kahan hai right now,transaction_management_help
+can you best financial advice for my current data please,financial_advice
+yar remove 200000 staff member at 70k salary check profit and runway based on my data,remove_employee_simulation
+bye batao,goodbye
+tell me simulate hiring na accountant for 100000 per month,hire_employee_simulation
+where am i spending the most money right now,expense_breakdown
+tell me how should an sme manage burn rate right now,financial_advice
+what if i add a new expense of 150k for 3 months,what_if_expense_simulation
+agr me employee nikal doon to kitna profit hoga,remove_employee_simulation
+hey transactions table kahan hai,transaction_management_help
+yar bitcoin prcie today?,out_of_scope
+bhai simulate buying new equipment worth 65000 batao,what_if_expense_simulation
+please can i upload hbl pdf tsatement,app_upload_help
+agar main aik banda kam karun to kitni bachat hogi right now,remove_employee_simulation
+naya banda rakhna hai 40000 lakh salary par abtao nuksan hoga ya faida,hire_employee_simulation
+tell em hi bot,greeting
+please category wise spending report do please,expense_breakdown
+mujhe batao simulate buying new equipment worth 50k,what_if_expense_simulation
+tell me agle 3 mahine ka cash flow kya hoga jaldi,check_forecast
+yar who is the prime minister based on my data,out_of_scope
+report kaise banayein aur save karein,report_export_help
+employee hata dun 50k salary wala to profit kitna barhega,remove_employee_simulation
+hey allah hafiz batao,goodbye
+please am i at liquidity risk based on my data,check_cash_runway
+tell me transaction edit ya delete kaise karun,transaction_management_help
+can you liquidity risk kaise kam karun right now,financial_advice
+mujhe batao staff kam karne se cash runway kitna barhega jaldi,remove_employee_simulation
+yar shukriya batao,goodbye
+can you ok bye,goodbye
+mujhe batao generate statement summary report based on my data,report_export_help
+can you statement upload nahi ho rahi?,app_upload_help
+salam bhai batao,greeting
+bhai thank you for your help based on my data,goodbye
+complete guide chahiye web app ka,app_navigation_help
+hey which cost is hurting my cash flow batao,expense_breakdown
+bhai agar 1.2 lakh employee add karun 120000 salary par kya impact hoga for 6 months jaldi,hire_employee_simulation
+mujhe batao agar 100000 employee add karun 120000 salary par kya impact hoga,hire_employee_simulation
+agar main 40000 par naya employee rakhun to kitna loss ya profit hoga based on my data,hire_employee_simulation
+hey mujhe koi kahani sunao,out_of_scope
+please what is my cash runway please,check_cash_runway
+mujhe batao simulate hiring an accountant for 150k per month right now,hire_employee_simulation
+hey hiring 50k sales people at 70k what happens to my runway batao,hire_employee_simulation
+yar how to use this web app,app_navigation_help
+mujhe batao breakdown of my monthly expenses,expense_breakdown
+please cash flow behtar kaise karun please,financial_advice
+bhai transactions filter kaise karte hain please,transaction_management_help
+salam jaldi,greeting
+yar paise bachane ki strategy batao jaldi,financial_advice
+hey ca style financial report kahan se milegi please,report_export_help
+yar agar 150k employee add karun 120000 salary par kya impact hoga,hire_employee_simulation
+future balance trend batao based on my data,check_forecast
+tell me who is the prime minister batao,out_of_scope
+show my top expense categories based on my data,expense_breakdown
+can you emplyoee hata dun 150k salary wala to profit kitna barhega for 6 months,remove_employee_simulation
+how many days left before cash runs out?,check_cash_runway
+muhje batao bitcoin price today,out_of_scope
+yar agar main 150k par naya employee rakhun to kitna loss ya profit hoga for 3 months please,hire_employee_simulation
+hey what if i cut variable expenses by 40000 percent based on my data,what_if_expense_simulation
+bhai reports export karne ka tarika right now,report_export_help
+can you report kaise banayein aur save karein?,report_export_help
+mujhe batao survival timer kitna dikha raha hai please,check_cash_runway
+tell me thank you for your help jaldi,goodbye
+mujhe batao transaction edit ya delete kaise karun jaldi,transaction_management_help
+bhai breakdown of my monthly expenses based on my data,expense_breakdown
+utilities bill kitna aya hai jaldi,expense_breakdown
+tell me reports export karne ka tarika jaldi,report_export_help
+agle 3 mhaine ka cash flow kya hoga based on my data,check_forecast
+tell me kya main 100000 salary wala employee afford kar sakta hun,hire_employee_simulation
+hey mera monthly revenue aur kharcha batao jaldi,check_balance_summary
+next 90 days liquidity prediction batao,check_forecast
+bhai agle mahine kitna balance bachega batao,check_forecast
+please agle mahine kitna balance bachega,check_forecast
+tell me recommend actions to increase liquidity please,financial_advice
+hey where am i spending the most money please,expense_breakdown
+bhai if my rent increases by 100000 what happens to runway for 2 months please,what_if_expense_simulation
+please fixed aur variable costs batao please,expense_breakdown
+can you agar 1.2 lakh employee add karun 120000 salary par kya impact hoga for 12 months,hire_employee_simulation
+will my balance grow or drop next quarter based on my data,check_forecast
+tell me tell me a joke,out_of_scope
+aaj mausam kaisa hai batao,out_of_scope
+please can i afford to hire 40000 developers at 150000 each for 2 montsh batao,hire_employee_simulation
+bhai total income and expesne batao,check_balance_summary
+excel report kaise generate karun based on my data,report_export_help
+can you hiring 40000 sales people at 70k what happens to my runway please,hire_employee_simulation
+please employee hata dun 200000 salary wala to profit kitna barhega,remove_employee_simulation
+can you can i afford to hire 200000 developers at 150000 each for 1 month,hire_employee_simulation
+tell me mera business kitne din chal sakta hai please,check_cash_runway
+yar total income and expense batao,check_balance_summary
+mujhe batao how to search a payment in ledger,transaction_management_help
+tell me kya main 100000 salary wala employee afford kar sakta hun for 12 months batao,hire_employee_simulation
+yar write a python program for sorting jaldi,out_of_scope
+agar main 75k par naya employee rakhun to kitna loss ya profit hoga,hire_employee_simulation
+please if i remove an employee what will happen to my profit?,remove_employee_simulation
+hey hello please,greeting
+am i in profit or loss this month,check_balance_summary
+yar galat entry delete karni hai based on my data,transaction_management_help
+bhai guide me through cashpulse features jaldi,app_navigation_help
+biggest cost driver kya hai,expense_breakdown
+can you firing one worker how much money do i save per month?,remove_employee_simulation
+bhai overall financial health dikhao based on my data,check_balance_summary
+that was helpful bye,goodbye
+hey bank statement kaise upload karun based on my data,app_upload_help
+how does cashpulse work,app_navigation_help
+yar alfalah csv file kaise upload karun,app_upload_help
+mujhe batao sing a song for me right now,out_of_scope
+yar overall financial health dikhao based on my data,check_balance_summary
+biggest cost driver kya hai batao,expense_breakdown
+hey mera monthly revenue aur kharcha batoa?,check_balance_summary
+which cost is hurting my cash flow batao,expense_breakdown
+employee hata dun 75k salary wala to profit kitna barhega batao,remove_employee_simulation
+can you liquidity risk kaise kam karun batao,financial_advice
+can you ca style financial report kahan se milegi batao,report_export_help
+kya main 75k salary wala employee afford kar sakta hun for 3 months,hire_employee_simulation
+hey transactions filter kaise karte hain,transaction_management_help
+can you can i download my monthly report please,report_export_help
+tell me agr me employee nikal doon to kitna profit hoga for 12 months,remove_employee_simulation
+please bohot shukriya?,goodbye
+bhai cash flow behtar kaise karun,financial_advice
+mujhe batao extra loan installment 65000 add karne par kya hoga batao,what_if_expense_simulation
+best financial advice for my current data batao,financial_advice
+bhai remove 1.2 lakh staff member at 70k salary check profit and runway based on my data,remove_employee_simulation
+can you pdf parse nahi ho rahi kya karun right now,app_upload_help
+sing a song for me,out_of_scope
+meezan bank excel upload error aa raha hai,app_upload_help
+can you naya staff add karne se cash runway kitna kam hoga?,hire_employee_simulation
+tell me meezan bank excel upload error aa raha hai jaldi,app_upload_help
+biggest cost driver kya hai based on my data,expense_breakdown
+yar zero balance date kya hai,check_cash_runway
+please where am i spending the most money,expense_breakdown
+please what if i cut variable expenses by 75k percent batao,what_if_expense_simulation
+mujhe batao what is my cash runway based on my data,check_cash_runway
+bhai will my balance grow or drop next quarter please,check_forecast
+hi there batao,greeting
+bhai what if i cut variable expenses by 40000 percent,what_if_expense_simulation
+hey mera business ktine din chal sakta hai batao,check_cash_runway
+tell me ocr failed on scanned image?,app_upload_help
+ubl statement import kaise hoti hai,app_upload_help
+bhai paise bachane ki strategy batao,financial_advice
+how do i download pdf report?,report_export_help
+muhje batao liquidity risk kaise kam karun,financial_advice
+mujhe batao reports export karne ka tarika,report_export_help
+please net monthly cash flwo kitna hai,check_balance_summary
+yar dashboard kaise samjhun batao,app_navigation_help
+mujhe batao bank statement kaise upload karun,app_upload_help
+mujhe batao tell me a joke,out_of_scope
+bhai account mein kitne paise pare hain,check_balance_summary
+tell me burn rate kitna hai mrea please,check_cash_runway
+hey statement upload nahi ho rahi,app_upload_help
+tell me dashboard kaise samjhun right now,app_navigation_help
+bhai how to cook patsa,out_of_scope
+can you is mahine profit hua ya loss please,check_balance_summary
+test scenario adding 40000 monthly cost for 6 months jaldi,what_if_expense_simulation
+bhai khuda hafiz,goodbye
+mujhe batao aoa based on my data,greeting
+can you category wise spending report do based on my data,expense_breakdown
+please report kaise banayein aur save karein jaldi,report_export_help
+mujhe batao category wise spending report do,expense_breakdown
+bhai when will my balance hit zero please,check_cash_runway
+please show my financial summary please,check_balance_summary
+please category wise spending report do?,expense_breakdown
+can you agr em employe rmove kroo to for 3 months,remove_employee_simulation
+can you my runway is low what should i do right now,financial_advice
+mujhe batao hi three,greeting
+tell me pdf download nahi ho raha please,report_export_help
+hey where am i spending the most money based on my data,expense_breakdown
+shwo my 90 day forecast jaldi,check_forecast
+hey reduce monthly expenses by 200000 percent simulate impact based on my data,what_if_expense_simulation
+can you show my 90 day forecast right now,check_forecast
+tell me test scenario adding 80k monthly cost for 6 months,what_if_expense_simulation
+khuda hafiz batao,goodbye
+please extra loan installment 1.2 lakh add karne par kya hoga?,what_if_expense_simulation
+yar sing a song for me please,out_of_scope
+transactions table kahan hai right now,transaction_management_help
+tell me future balance trend batao,check_forecast
+yar recommend actions to increase liquidity based on my data,financial_advice
+tell me extra loan installment 100000 add karne par kya hoga batao,what_if_expense_simulation
+mujhe batao category manually change kaise karun please,transaction_management_help
+yar biggest cost driver kya hai?,expense_breakdown
+how many days left before cash runs out,check_cash_runway
+please if i remove an employee what will happen to my profit for 3 months batao,remove_employee_simulation
+hey where can i see all my transactions,transaction_management_help
+mujhe batao bye based on my adta,goodbye
+agar 150k employees nikal dun 100k salary wale to kitna faida hoga for 3 months,remove_employee_simulation
+tell me net monthly cash flow kitna hai,check_balance_summary
+what if i add a new expense of 1.2 lakh for 3 months,what_if_expense_simulation
+please how much money do i have jaldi,check_balance_summary
+yar which file formats are supported jaldi,app_upload_help
+please where is the reports section,report_export_help
+can you my runway is low what should i do based on my data,financial_advice
+yar kya haal hai based on my data,greeting
+can you bank statement kaise upload karun,app_upload_help
+hey what is my daily burn rate jaldi,check_cash_runway
+please who won the cricket match yesterday based on my data,out_of_scope
+please mujhe app use karne mein mushkil ho rahi hai batao,app_navigation_help
+yar what is my cash runway jaldi,check_cash_runway
+bhai tell me a joke,out_of_scope
+bhai breakdown of my monthly expenses,expense_breakdown
+mujhe koi kahani sunao,out_of_scope
+yar generate statement summary report jaldi,report_export_help
+tell me nyaa banda rakhna hai 200000 lakh salary par batao nuksan hoga ya faida,hire_employee_simulation
+yar good evening based on my data,greeting
+mujhe batao simulate buying new equipment worth 80k please,what_if_expense_simulation
+can you biggest cost driver kya hai?,expense_breakdown
+bhai bye right now,goodbye
+hey when will my balance hit zero based on my data,check_cash_runway
+please supported banks list batao,app_upload_help
+yar recommend actions to increase liquidity jaldi,financial_advice
+yar agar 50k employee add karun 120000 salary par kya impact hoga based on my data,hire_employee_simulation
+how much money do i have right now,check_balance_summary
+tell me whta is my daily burn rate jaldi,check_cash_runway
+tell me predict my balance afetr 30 days,check_forecast
+can you complete guide chahiye web app ka jaldi,app_navigation_help
